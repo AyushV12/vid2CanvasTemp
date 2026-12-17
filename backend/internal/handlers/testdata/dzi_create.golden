@@ -1,0 +1,1185 @@
+=== csv 0false
+200 Content-Type="application/json"
+{"dzi_image":"/m00false/m00false.dzi","folder_name":"m00false","dzi_meta_data":0,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":19.2,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["a.csv","b.csv","c.csv"],"full_structure_lengths":[],"frame_lengths":[7,4,9],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m00false/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m00false/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m00false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m00false/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m00false/frames/video_0/frame_0001.png
+ffmpeg -ss 0.700 -i <DATA>/c/m00false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_0/frame_0002.png
+ffmpeg -ss 1.400 -i <DATA>/c/m00false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_0/frame_0003.png
+ffmpeg -ss 2.100 -i <DATA>/c/m00false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_0/frame_0004.png
+ffmpeg -ss 2.800 -i <DATA>/c/m00false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_0/frame_0005.png
+ffmpeg -ss 3.500 -i <DATA>/c/m00false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_0/frame_0006.png
+ffmpeg -ss 4.200 -i <DATA>/c/m00false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_0/frame_0007.png
+ffmpeg -ss 4.850 -i <DATA>/c/m00false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_0/frame_0008.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m00false/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m00false/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m00false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m00false/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m00false/frames/video_1/frame_0001.png
+ffmpeg -ss 0.548 -i <DATA>/c/m00false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_1/frame_0002.png
+ffmpeg -ss 1.096 -i <DATA>/c/m00false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_1/frame_0003.png
+ffmpeg -ss 1.644 -i <DATA>/c/m00false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_1/frame_0004.png
+ffmpeg -ss 2.192 -i <DATA>/c/m00false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_1/frame_0005.png
+ffmpeg -ss 2.740 -i <DATA>/c/m00false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_1/frame_0006.png
+ffmpeg -ss 3.288 -i <DATA>/c/m00false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_1/frame_0007.png
+ffmpeg -ss 3.836 -i <DATA>/c/m00false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_1/frame_0008.png
+ffmpeg -ss 4.384 -i <DATA>/c/m00false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_1/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m00false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_1/partialFrame.png
+vipsheader -f width <DATA>/c/m00false/frames/video_1/partialFrame.png
+vipsheader -f height <DATA>/c/m00false/frames/video_1/partialFrame.png
+vips crop <DATA>/c/m00false/frames/video_1/partialFrame.png <DATA>/c/m00false/frames/video_1/partialFrame_cropped.png 0 0 160 113
+vips black <DATA>/c/m00false/frames/video_1/temp_blank.png 160 7
+vips join <DATA>/c/m00false/frames/video_1/temp_blank.png <DATA>/c/m00false/frames/video_1/partialFrame_cropped.png <DATA>/c/m00false/frames/video_1/frame_0010.png vertical
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m00false/uploaded_videos/v3.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m00false/uploaded_videos/v3.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m00false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_2/frame_0001.png
+vipsheader -f width <DATA>/c/m00false/frames/video_2/frame_0001.png
+vipsheader -f height <DATA>/c/m00false/frames/video_2/frame_0001.png
+ffmpeg -ss 0.692 -i <DATA>/c/m00false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_2/frame_0002.png
+ffmpeg -ss 1.385 -i <DATA>/c/m00false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_2/frame_0003.png
+ffmpeg -ss 2.077 -i <DATA>/c/m00false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_2/frame_0004.png
+ffmpeg -ss 2.769 -i <DATA>/c/m00false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_2/frame_0005.png
+ffmpeg -ss 3.462 -i <DATA>/c/m00false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_2/frame_0006.png
+ffmpeg -ss 4.154 -i <DATA>/c/m00false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_2/frame_0007.png
+ffmpeg -ss 4.846 -i <DATA>/c/m00false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_2/frame_0008.png
+ffmpeg -ss 4.900 -i <DATA>/c/m00false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00false/frames/video_2/partialFrame.png
+vipsheader -f width <DATA>/c/m00false/frames/video_2/partialFrame.png
+vipsheader -f height <DATA>/c/m00false/frames/video_2/partialFrame.png
+vips crop <DATA>/c/m00false/frames/video_2/partialFrame.png <DATA>/c/m00false/frames/video_2/partialFrame_cropped.png 0 0 160 9
+vips black <DATA>/c/m00false/frames/video_2/temp_blank.png 160 111
+vips join <DATA>/c/m00false/frames/video_2/temp_blank.png <DATA>/c/m00false/frames/video_2/partialFrame_cropped.png <DATA>/c/m00false/frames/video_2/frame_0009.png vertical
+vips black <DATA>/c/m00false/frames/video_0/frame_0009.png 160 240
+vips arrayjoin <DATA>/c/m00false/frames/video_0/frame_0008.png <DATA>/c/m00false/frames/video_0/frame_0007.png <DATA>/c/m00false/frames/video_0/frame_0006.png <DATA>/c/m00false/frames/video_0/frame_0005.png <DATA>/c/m00false/frames/video_0/frame_0004.png <DATA>/c/m00false/frames/video_0/frame_0003.png <DATA>/c/m00false/frames/video_0/frame_0002.png <DATA>/c/m00false/frames/video_0/frame_0001.png <DATA>/c/m00false/frames/video_0/same_frame_buff.png --across 1
+vips join <DATA>/c/m00false/frames/video_0/frame_0009.png <DATA>/c/m00false/frames/video_0/same_frame_buff.png <DATA>/c/m00false/frames/vid_0000.png vertical
+vips arrayjoin <DATA>/c/m00false/frames/video_1/frame_0010.png <DATA>/c/m00false/frames/video_1/frame_0009.png <DATA>/c/m00false/frames/video_1/frame_0008.png <DATA>/c/m00false/frames/video_1/frame_0007.png <DATA>/c/m00false/frames/video_1/frame_0006.png <DATA>/c/m00false/frames/video_1/frame_0005.png <DATA>/c/m00false/frames/video_1/frame_0004.png <DATA>/c/m00false/frames/video_1/frame_0003.png <DATA>/c/m00false/frames/video_1/frame_0002.png <DATA>/c/m00false/frames/video_1/frame_0001.png <DATA>/c/m00false/frames/vid_0001.png --across 1
+vips black <DATA>/c/m00false/frames/video_2/frame_0010.png 160 120
+vips arrayjoin <DATA>/c/m00false/frames/video_2/frame_0009.png <DATA>/c/m00false/frames/video_2/frame_0008.png <DATA>/c/m00false/frames/video_2/frame_0007.png <DATA>/c/m00false/frames/video_2/frame_0006.png <DATA>/c/m00false/frames/video_2/frame_0005.png <DATA>/c/m00false/frames/video_2/frame_0004.png <DATA>/c/m00false/frames/video_2/frame_0003.png <DATA>/c/m00false/frames/video_2/frame_0002.png <DATA>/c/m00false/frames/video_2/frame_0001.png <DATA>/c/m00false/frames/video_2/same_frame_buff.png --across 1
+vips join <DATA>/c/m00false/frames/video_2/frame_0010.png <DATA>/c/m00false/frames/video_2/same_frame_buff.png <DATA>/c/m00false/frames/vid_0002.png vertical
+vips arrayjoin <DATA>/c/m00false/frames/vid_0000.png <DATA>/c/m00false/frames/vid_0001.png <DATA>/c/m00false/frames/vid_0002.png <DATA>/c/m00false/output/final.png --across 3
+vipsheader -f width <DATA>/c/m00false/output/final.png
+vipsheader -f height <DATA>/c/m00false/output/final.png
+vips dzsave <DATA>/c/m00false/output/final.png <DATA>/c/m00false/m00false
+--- files
+m00false.json fce67ee964dcb9a9be27ed5bf5effea8bb34a888070d0f017083cd62f40d7f26
+uploaded_csvs/a.csv 5496f2d9464f8d0b3758c1c4093e6bcc3ac114b293bfa8809b5a65c67458a0b5
+uploaded_csvs/b.csv 98ac4f33a9c23676b6bf89aca10951f5d93ef8f468673e342d3ddadb84fd4b9b
+uploaded_csvs/c.csv ccb16cfa25780695f55b074c31795b8c515a10fd1b4e8cfe6815121a4e349194
+=== structure 0false
+200 Content-Type="application/json"
+{"dzi_image":"/m10false/m10false.dzi","folder_name":"m10false","dzi_meta_data":1,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":23.333333333333332,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":[],"full_structure_lengths":[40,33],"frame_lengths":[6,6],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m10false/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m10false/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m10false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m10false/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m10false/frames/video_0/frame_0001.png
+ffmpeg -ss 0.740 -i <DATA>/c/m10false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_0/frame_0002.png
+ffmpeg -ss 1.470 -i <DATA>/c/m10false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_0/frame_0003.png
+ffmpeg -ss 2.210 -i <DATA>/c/m10false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_0/frame_0004.png
+ffmpeg -ss 2.940 -i <DATA>/c/m10false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_0/frame_0005.png
+ffmpeg -ss 3.680 -i <DATA>/c/m10false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_0/frame_0006.png
+ffmpeg -ss 4.410 -i <DATA>/c/m10false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_0/frame_0007.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m10false/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m10false/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m10false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m10false/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m10false/frames/video_1/frame_0001.png
+ffmpeg -ss 0.890 -i <DATA>/c/m10false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_1/frame_0002.png
+ffmpeg -ss 1.780 -i <DATA>/c/m10false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_1/frame_0003.png
+ffmpeg -ss 2.670 -i <DATA>/c/m10false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_1/frame_0004.png
+ffmpeg -ss 3.560 -i <DATA>/c/m10false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_1/frame_0005.png
+ffmpeg -ss 4.450 -i <DATA>/c/m10false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10false/frames/video_1/frame_0006.png
+vips arrayjoin <DATA>/c/m10false/frames/video_0/frame_0007.png <DATA>/c/m10false/frames/video_0/frame_0006.png <DATA>/c/m10false/frames/video_0/frame_0005.png <DATA>/c/m10false/frames/video_0/frame_0004.png <DATA>/c/m10false/frames/video_0/frame_0003.png <DATA>/c/m10false/frames/video_0/frame_0002.png <DATA>/c/m10false/frames/video_0/frame_0001.png <DATA>/c/m10false/frames/vid_0000.png --across 1
+vips black <DATA>/c/m10false/frames/video_1/frame_0007.png 160 120
+vips arrayjoin <DATA>/c/m10false/frames/video_1/frame_0006.png <DATA>/c/m10false/frames/video_1/frame_0005.png <DATA>/c/m10false/frames/video_1/frame_0004.png <DATA>/c/m10false/frames/video_1/frame_0003.png <DATA>/c/m10false/frames/video_1/frame_0002.png <DATA>/c/m10false/frames/video_1/frame_0001.png <DATA>/c/m10false/frames/video_1/same_frame_buff.png --across 1
+vips join <DATA>/c/m10false/frames/video_1/frame_0007.png <DATA>/c/m10false/frames/video_1/same_frame_buff.png <DATA>/c/m10false/frames/vid_0001.png vertical
+vips arrayjoin <DATA>/c/m10false/frames/vid_0000.png <DATA>/c/m10false/frames/vid_0001.png <DATA>/c/m10false/output/final.png --across 2
+vipsheader -f width <DATA>/c/m10false/output/final.png
+vipsheader -f height <DATA>/c/m10false/output/final.png
+vips dzsave <DATA>/c/m10false/output/final.png <DATA>/c/m10false/m10false
+--- files
+m10false.json 8c7320c82b22842e982777f1ea6fda9064065cbfcb0667dfdc47c748f785edd4
+=== skipping 0false
+200 Content-Type="application/json"
+{"dzi_image":"/m20false/m20false.dzi","folder_name":"m20false","dzi_meta_data":2,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":19.591836734693878,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":[],"full_structure_lengths":[],"frame_lengths":[7,7],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m20false/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m20false/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m20false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m20false/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m20false/frames/video_0/frame_0001.png
+ffmpeg -ss 0.690 -i <DATA>/c/m20false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_0/frame_0002.png
+ffmpeg -ss 1.370 -i <DATA>/c/m20false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_0/frame_0003.png
+ffmpeg -ss 2.060 -i <DATA>/c/m20false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_0/frame_0004.png
+ffmpeg -ss 2.740 -i <DATA>/c/m20false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_0/frame_0005.png
+ffmpeg -ss 3.430 -i <DATA>/c/m20false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_0/frame_0006.png
+ffmpeg -ss 4.120 -i <DATA>/c/m20false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_0/frame_0007.png
+ffmpeg -ss 4.800 -i <DATA>/c/m20false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_0/frame_0008.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m20false/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m20false/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m20false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m20false/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m20false/frames/video_1/frame_0001.png
+ffmpeg -ss 0.690 -i <DATA>/c/m20false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_1/frame_0002.png
+ffmpeg -ss 1.370 -i <DATA>/c/m20false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_1/frame_0003.png
+ffmpeg -ss 2.060 -i <DATA>/c/m20false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_1/frame_0004.png
+ffmpeg -ss 2.740 -i <DATA>/c/m20false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_1/frame_0005.png
+ffmpeg -ss 3.430 -i <DATA>/c/m20false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_1/frame_0006.png
+ffmpeg -ss 4.120 -i <DATA>/c/m20false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_1/frame_0007.png
+ffmpeg -ss 4.800 -i <DATA>/c/m20false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20false/frames/video_1/frame_0008.png
+vips arrayjoin <DATA>/c/m20false/frames/video_0/frame_0008.png <DATA>/c/m20false/frames/video_0/frame_0007.png <DATA>/c/m20false/frames/video_0/frame_0006.png <DATA>/c/m20false/frames/video_0/frame_0005.png <DATA>/c/m20false/frames/video_0/frame_0004.png <DATA>/c/m20false/frames/video_0/frame_0003.png <DATA>/c/m20false/frames/video_0/frame_0002.png <DATA>/c/m20false/frames/video_0/frame_0001.png <DATA>/c/m20false/frames/vid_0000.png --across 1
+vips arrayjoin <DATA>/c/m20false/frames/video_1/frame_0008.png <DATA>/c/m20false/frames/video_1/frame_0007.png <DATA>/c/m20false/frames/video_1/frame_0006.png <DATA>/c/m20false/frames/video_1/frame_0005.png <DATA>/c/m20false/frames/video_1/frame_0004.png <DATA>/c/m20false/frames/video_1/frame_0003.png <DATA>/c/m20false/frames/video_1/frame_0002.png <DATA>/c/m20false/frames/video_1/frame_0001.png <DATA>/c/m20false/frames/vid_0001.png --across 1
+vips arrayjoin <DATA>/c/m20false/frames/vid_0000.png <DATA>/c/m20false/frames/vid_0001.png <DATA>/c/m20false/output/final.png --across 2
+vipsheader -f width <DATA>/c/m20false/output/final.png
+vipsheader -f height <DATA>/c/m20false/output/final.png
+vips dzsave <DATA>/c/m20false/output/final.png <DATA>/c/m20false/m20false
+--- files
+m20false.json 93fa78ce6c58468c3761886c70f0b04d4fed4df1ffa40f04702fbc3a98c35c16
+=== offsets 0false
+200 Content-Type="application/json"
+{"dzi_image":"/m30false/m30false.dzi","folder_name":"m30false","dzi_meta_data":3,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":24,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["a.csv","b.csv","c.csv"],"full_structure_lengths":[],"frame_lengths":[6,6,6],"offset_values":[5,0,12],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m30false/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m30false/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m30false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m30false/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m30false/frames/video_0/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m30false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_0/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m30false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_0/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m30false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_0/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m30false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_0/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m30false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_0/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m30false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_0/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m30false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_0/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m30false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_0/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m30false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_0/partialFrame.png
+vipsheader -f width <DATA>/c/m30false/frames/video_0/partialFrame.png
+vipsheader -f height <DATA>/c/m30false/frames/video_0/partialFrame.png
+vips crop <DATA>/c/m30false/frames/video_0/partialFrame.png <DATA>/c/m30false/frames/video_0/partialFrame_cropped.png 0 0 160 20
+vips black <DATA>/c/m30false/frames/video_0/temp_blank.png 160 100
+vips join <DATA>/c/m30false/frames/video_0/temp_blank.png <DATA>/c/m30false/frames/video_0/partialFrame_cropped.png <DATA>/c/m30false/frames/video_0/frame_0010.png vertical
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m30false/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m30false/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m30false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m30false/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m30false/frames/video_1/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m30false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_1/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m30false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_1/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m30false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_1/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m30false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_1/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m30false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_1/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m30false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_1/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m30false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_1/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m30false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_1/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m30false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_1/partialFrame.png
+vipsheader -f width <DATA>/c/m30false/frames/video_1/partialFrame.png
+vipsheader -f height <DATA>/c/m30false/frames/video_1/partialFrame.png
+vips crop <DATA>/c/m30false/frames/video_1/partialFrame.png <DATA>/c/m30false/frames/video_1/partialFrame_cropped.png 0 100 160 20
+vips black <DATA>/c/m30false/frames/video_1/temp_blank.png 160 100
+vips join <DATA>/c/m30false/frames/video_1/partialFrame_cropped.png <DATA>/c/m30false/frames/video_1/temp_blank.png <DATA>/c/m30false/frames/video_1/frame_0010.png vertical
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m30false/uploaded_videos/v3.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m30false/uploaded_videos/v3.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m30false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_2/frame_0001.png
+vipsheader -f width <DATA>/c/m30false/frames/video_2/frame_0001.png
+vipsheader -f height <DATA>/c/m30false/frames/video_2/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m30false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_2/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m30false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_2/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m30false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_2/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m30false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_2/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m30false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_2/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m30false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_2/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m30false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_2/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m30false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_2/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m30false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30false/frames/video_2/partialFrame.png
+vipsheader -f width <DATA>/c/m30false/frames/video_2/partialFrame.png
+vipsheader -f height <DATA>/c/m30false/frames/video_2/partialFrame.png
+vips crop <DATA>/c/m30false/frames/video_2/partialFrame.png <DATA>/c/m30false/frames/video_2/partialFrame_cropped.png 0 0 160 20
+vips black <DATA>/c/m30false/frames/video_2/temp_blank.png 160 100
+vips join <DATA>/c/m30false/frames/video_2/temp_blank.png <DATA>/c/m30false/frames/video_2/partialFrame_cropped.png <DATA>/c/m30false/frames/video_2/frame_0010.png vertical
+vips black <DATA>/c/m30false/frames/video_0/frame_0011.png 160 140
+vips arrayjoin <DATA>/c/m30false/frames/video_0/frame_0010.png <DATA>/c/m30false/frames/video_0/frame_0009.png <DATA>/c/m30false/frames/video_0/frame_0008.png <DATA>/c/m30false/frames/video_0/frame_0007.png <DATA>/c/m30false/frames/video_0/frame_0006.png <DATA>/c/m30false/frames/video_0/frame_0005.png <DATA>/c/m30false/frames/video_0/frame_0004.png <DATA>/c/m30false/frames/video_0/frame_0003.png <DATA>/c/m30false/frames/video_0/frame_0002.png <DATA>/c/m30false/frames/video_0/frame_0001.png <DATA>/c/m30false/frames/video_0/same_frame_buff.png --across 1
+vips join <DATA>/c/m30false/frames/video_0/frame_0011.png <DATA>/c/m30false/frames/video_0/same_frame_buff.png <DATA>/c/m30false/frames/video_0/after_frame_buff.png vertical
+vips black <DATA>/c/m30false/frames/video_0/final_blank_frame_0011.png 160 100
+vips join <DATA>/c/m30false/frames/video_0/after_frame_buff.png <DATA>/c/m30false/frames/video_0/final_blank_frame_0011.png <DATA>/c/m30false/frames/vid_0000.png vertical
+vips black <DATA>/c/m30false/frames/video_1/frame_0011.png 160 240
+vips arrayjoin <DATA>/c/m30false/frames/video_1/frame_0001.png <DATA>/c/m30false/frames/video_1/frame_0002.png <DATA>/c/m30false/frames/video_1/frame_0003.png <DATA>/c/m30false/frames/video_1/frame_0004.png <DATA>/c/m30false/frames/video_1/frame_0005.png <DATA>/c/m30false/frames/video_1/frame_0006.png <DATA>/c/m30false/frames/video_1/frame_0007.png <DATA>/c/m30false/frames/video_1/frame_0008.png <DATA>/c/m30false/frames/video_1/frame_0009.png <DATA>/c/m30false/frames/video_1/frame_0010.png <DATA>/c/m30false/frames/video_1/same_frame_buff.png --across 1
+vips join <DATA>/c/m30false/frames/video_1/same_frame_buff.png <DATA>/c/m30false/frames/video_1/frame_0011.png <DATA>/c/m30false/frames/vid_0001.png vertical
+vips arrayjoin <DATA>/c/m30false/frames/video_2/frame_0010.png <DATA>/c/m30false/frames/video_2/frame_0009.png <DATA>/c/m30false/frames/video_2/frame_0008.png <DATA>/c/m30false/frames/video_2/frame_0007.png <DATA>/c/m30false/frames/video_2/frame_0006.png <DATA>/c/m30false/frames/video_2/frame_0005.png <DATA>/c/m30false/frames/video_2/frame_0004.png <DATA>/c/m30false/frames/video_2/frame_0003.png <DATA>/c/m30false/frames/video_2/frame_0002.png <DATA>/c/m30false/frames/video_2/frame_0001.png <DATA>/c/m30false/frames/video_2/after_frame_buff.png --across 1
+vips black <DATA>/c/m30false/frames/video_2/final_blank_frame_0011.png 160 240
+vips join <DATA>/c/m30false/frames/video_2/after_frame_buff.png <DATA>/c/m30false/frames/video_2/final_blank_frame_0011.png <DATA>/c/m30false/frames/vid_0002.png vertical
+vips arrayjoin <DATA>/c/m30false/frames/vid_0000.png <DATA>/c/m30false/frames/vid_0001.png <DATA>/c/m30false/frames/vid_0002.png <DATA>/c/m30false/output/final.png --across 3
+vipsheader -f width <DATA>/c/m30false/output/final.png
+vipsheader -f height <DATA>/c/m30false/output/final.png
+vips dzsave <DATA>/c/m30false/output/final.png <DATA>/c/m30false/m30false
+--- files
+m30false.json 5fd1ae84acaa44742956bc9219a1545dbd04658655a52c84cd94b55efe94e294
+uploaded_csvs/a.csv 5496f2d9464f8d0b3758c1c4093e6bcc3ac114b293bfa8809b5a65c67458a0b5
+uploaded_csvs/b.csv 98ac4f33a9c23676b6bf89aca10951f5d93ef8f468673e342d3ddadb84fd4b9b
+uploaded_csvs/c.csv ccb16cfa25780695f55b074c31795b8c515a10fd1b4e8cfe6815121a4e349194
+=== extracted 0false
+200 Content-Type="application/json"
+{"dzi_image":"/m40false/m40false.dzi","folder_name":"m40false","dzi_meta_data":4,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":72,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["v1.csv"],"full_structure_lengths":[],"frame_lengths":[3],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160}]}
+--- commands
+extractCSV -af <DATA>/c/m40false/uploaded_videos
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m40false/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m40false/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m40false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m40false/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m40false/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m40false/frames/video_0/frame_0001.png
+ffmpeg -ss 3.000 -i <DATA>/c/m40false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m40false/frames/video_0/frame_0002.png
+ffmpeg -ss 4.900 -i <DATA>/c/m40false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m40false/frames/video_0/partialFrame.png
+vipsheader -f width <DATA>/c/m40false/frames/video_0/partialFrame.png
+vipsheader -f height <DATA>/c/m40false/frames/video_0/partialFrame.png
+vips crop <DATA>/c/m40false/frames/video_0/partialFrame.png <DATA>/c/m40false/frames/video_0/partialFrame_cropped.png 0 0 160 76
+vips black <DATA>/c/m40false/frames/video_0/temp_blank.png 160 44
+vips join <DATA>/c/m40false/frames/video_0/temp_blank.png <DATA>/c/m40false/frames/video_0/partialFrame_cropped.png <DATA>/c/m40false/frames/video_0/frame_0003.png vertical
+vips arrayjoin <DATA>/c/m40false/frames/video_0/frame_0003.png <DATA>/c/m40false/frames/video_0/frame_0002.png <DATA>/c/m40false/frames/video_0/frame_0001.png <DATA>/c/m40false/frames/vid_0000.png --across 1
+vips arrayjoin <DATA>/c/m40false/frames/vid_0000.png <DATA>/c/m40false/output/final.png --across 1
+vipsheader -f width <DATA>/c/m40false/output/final.png
+vipsheader -f height <DATA>/c/m40false/output/final.png
+vips dzsave <DATA>/c/m40false/output/final.png <DATA>/c/m40false/m40false
+--- files
+m40false.json f51349bf1efe01ef6d1e8906e4409021847fa733a90ad273f380427109c1524a
+uploaded_csvs/v1.csv 92316a6754f85c1a6336573ec9c76b42e4ed8b9485c362c5ca956ba7cd43e531
+=== csv 0true
+200 Content-Type="application/json"
+{"dzi_image":"/m00true/m00true.dzi","folder_name":"m00true","dzi_meta_data":0,"direction":0,"is_reverse":true,"pixel_by_unit_ratio":19.2,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["a.csv","b.csv","c.csv"],"full_structure_lengths":[],"frame_lengths":[7,4,9],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m00true/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m00true/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m00true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m00true/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m00true/frames/video_0/frame_0001.png
+ffmpeg -ss 0.700 -i <DATA>/c/m00true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_0/frame_0002.png
+ffmpeg -ss 1.400 -i <DATA>/c/m00true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_0/frame_0003.png
+ffmpeg -ss 2.100 -i <DATA>/c/m00true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_0/frame_0004.png
+ffmpeg -ss 2.800 -i <DATA>/c/m00true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_0/frame_0005.png
+ffmpeg -ss 3.500 -i <DATA>/c/m00true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_0/frame_0006.png
+ffmpeg -ss 4.200 -i <DATA>/c/m00true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_0/frame_0007.png
+ffmpeg -ss 4.850 -i <DATA>/c/m00true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_0/frame_0008.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m00true/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m00true/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m00true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m00true/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m00true/frames/video_1/frame_0001.png
+ffmpeg -ss 0.548 -i <DATA>/c/m00true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_1/frame_0002.png
+ffmpeg -ss 1.096 -i <DATA>/c/m00true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_1/frame_0003.png
+ffmpeg -ss 1.644 -i <DATA>/c/m00true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_1/frame_0004.png
+ffmpeg -ss 2.192 -i <DATA>/c/m00true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_1/frame_0005.png
+ffmpeg -ss 2.740 -i <DATA>/c/m00true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_1/frame_0006.png
+ffmpeg -ss 3.288 -i <DATA>/c/m00true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_1/frame_0007.png
+ffmpeg -ss 3.836 -i <DATA>/c/m00true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_1/frame_0008.png
+ffmpeg -ss 4.384 -i <DATA>/c/m00true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_1/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m00true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_1/partialFrame.png
+vipsheader -f width <DATA>/c/m00true/frames/video_1/partialFrame.png
+vipsheader -f height <DATA>/c/m00true/frames/video_1/partialFrame.png
+vips crop <DATA>/c/m00true/frames/video_1/partialFrame.png <DATA>/c/m00true/frames/video_1/partialFrame_cropped.png 0 7 160 113
+vips black <DATA>/c/m00true/frames/video_1/temp_blank.png 160 7
+vips join <DATA>/c/m00true/frames/video_1/partialFrame_cropped.png <DATA>/c/m00true/frames/video_1/temp_blank.png <DATA>/c/m00true/frames/video_1/frame_0010.png vertical
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m00true/uploaded_videos/v3.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m00true/uploaded_videos/v3.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m00true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_2/frame_0001.png
+vipsheader -f width <DATA>/c/m00true/frames/video_2/frame_0001.png
+vipsheader -f height <DATA>/c/m00true/frames/video_2/frame_0001.png
+ffmpeg -ss 0.692 -i <DATA>/c/m00true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_2/frame_0002.png
+ffmpeg -ss 1.385 -i <DATA>/c/m00true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_2/frame_0003.png
+ffmpeg -ss 2.077 -i <DATA>/c/m00true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_2/frame_0004.png
+ffmpeg -ss 2.769 -i <DATA>/c/m00true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_2/frame_0005.png
+ffmpeg -ss 3.462 -i <DATA>/c/m00true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_2/frame_0006.png
+ffmpeg -ss 4.154 -i <DATA>/c/m00true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_2/frame_0007.png
+ffmpeg -ss 4.846 -i <DATA>/c/m00true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_2/frame_0008.png
+ffmpeg -ss 4.900 -i <DATA>/c/m00true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m00true/frames/video_2/partialFrame.png
+vipsheader -f width <DATA>/c/m00true/frames/video_2/partialFrame.png
+vipsheader -f height <DATA>/c/m00true/frames/video_2/partialFrame.png
+vips crop <DATA>/c/m00true/frames/video_2/partialFrame.png <DATA>/c/m00true/frames/video_2/partialFrame_cropped.png 0 111 160 9
+vips black <DATA>/c/m00true/frames/video_2/temp_blank.png 160 111
+vips join <DATA>/c/m00true/frames/video_2/partialFrame_cropped.png <DATA>/c/m00true/frames/video_2/temp_blank.png <DATA>/c/m00true/frames/video_2/frame_0009.png vertical
+vips black <DATA>/c/m00true/frames/video_0/frame_0009.png 160 240
+vips arrayjoin <DATA>/c/m00true/frames/video_0/frame_0001.png <DATA>/c/m00true/frames/video_0/frame_0002.png <DATA>/c/m00true/frames/video_0/frame_0003.png <DATA>/c/m00true/frames/video_0/frame_0004.png <DATA>/c/m00true/frames/video_0/frame_0005.png <DATA>/c/m00true/frames/video_0/frame_0006.png <DATA>/c/m00true/frames/video_0/frame_0007.png <DATA>/c/m00true/frames/video_0/frame_0008.png <DATA>/c/m00true/frames/video_0/same_frame_buff.png --across 1
+vips join <DATA>/c/m00true/frames/video_0/same_frame_buff.png <DATA>/c/m00true/frames/video_0/frame_0009.png <DATA>/c/m00true/frames/vid_0000.png vertical
+vips arrayjoin <DATA>/c/m00true/frames/video_1/frame_0001.png <DATA>/c/m00true/frames/video_1/frame_0002.png <DATA>/c/m00true/frames/video_1/frame_0003.png <DATA>/c/m00true/frames/video_1/frame_0004.png <DATA>/c/m00true/frames/video_1/frame_0005.png <DATA>/c/m00true/frames/video_1/frame_0006.png <DATA>/c/m00true/frames/video_1/frame_0007.png <DATA>/c/m00true/frames/video_1/frame_0008.png <DATA>/c/m00true/frames/video_1/frame_0009.png <DATA>/c/m00true/frames/video_1/frame_0010.png <DATA>/c/m00true/frames/vid_0001.png --across 1
+vips black <DATA>/c/m00true/frames/video_2/frame_0010.png 160 120
+vips arrayjoin <DATA>/c/m00true/frames/video_2/frame_0001.png <DATA>/c/m00true/frames/video_2/frame_0002.png <DATA>/c/m00true/frames/video_2/frame_0003.png <DATA>/c/m00true/frames/video_2/frame_0004.png <DATA>/c/m00true/frames/video_2/frame_0005.png <DATA>/c/m00true/frames/video_2/frame_0006.png <DATA>/c/m00true/frames/video_2/frame_0007.png <DATA>/c/m00true/frames/video_2/frame_0008.png <DATA>/c/m00true/frames/video_2/frame_0009.png <DATA>/c/m00true/frames/video_2/same_frame_buff.png --across 1
+vips join <DATA>/c/m00true/frames/video_2/same_frame_buff.png <DATA>/c/m00true/frames/video_2/frame_0010.png <DATA>/c/m00true/frames/vid_0002.png vertical
+vips arrayjoin <DATA>/c/m00true/frames/vid_0000.png <DATA>/c/m00true/frames/vid_0001.png <DATA>/c/m00true/frames/vid_0002.png <DATA>/c/m00true/output/final.png --across 3
+vipsheader -f width <DATA>/c/m00true/output/final.png
+vipsheader -f height <DATA>/c/m00true/output/final.png
+vips dzsave <DATA>/c/m00true/output/final.png <DATA>/c/m00true/m00true
+--- files
+m00true.json 4b1347accd9a68a1b11a167c6bcf7316e69215c31b01ba508ab6d5a1aef84ba6
+uploaded_csvs/a.csv 5496f2d9464f8d0b3758c1c4093e6bcc3ac114b293bfa8809b5a65c67458a0b5
+uploaded_csvs/b.csv 98ac4f33a9c23676b6bf89aca10951f5d93ef8f468673e342d3ddadb84fd4b9b
+uploaded_csvs/c.csv ccb16cfa25780695f55b074c31795b8c515a10fd1b4e8cfe6815121a4e349194
+=== structure 0true
+200 Content-Type="application/json"
+{"dzi_image":"/m10true/m10true.dzi","folder_name":"m10true","dzi_meta_data":1,"direction":0,"is_reverse":true,"pixel_by_unit_ratio":23.333333333333332,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":[],"full_structure_lengths":[40,33],"frame_lengths":[6,6],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m10true/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m10true/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m10true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m10true/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m10true/frames/video_0/frame_0001.png
+ffmpeg -ss 0.740 -i <DATA>/c/m10true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_0/frame_0002.png
+ffmpeg -ss 1.470 -i <DATA>/c/m10true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_0/frame_0003.png
+ffmpeg -ss 2.210 -i <DATA>/c/m10true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_0/frame_0004.png
+ffmpeg -ss 2.940 -i <DATA>/c/m10true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_0/frame_0005.png
+ffmpeg -ss 3.680 -i <DATA>/c/m10true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_0/frame_0006.png
+ffmpeg -ss 4.410 -i <DATA>/c/m10true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_0/frame_0007.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m10true/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m10true/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m10true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m10true/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m10true/frames/video_1/frame_0001.png
+ffmpeg -ss 0.890 -i <DATA>/c/m10true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_1/frame_0002.png
+ffmpeg -ss 1.780 -i <DATA>/c/m10true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_1/frame_0003.png
+ffmpeg -ss 2.670 -i <DATA>/c/m10true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_1/frame_0004.png
+ffmpeg -ss 3.560 -i <DATA>/c/m10true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_1/frame_0005.png
+ffmpeg -ss 4.450 -i <DATA>/c/m10true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m10true/frames/video_1/frame_0006.png
+vips arrayjoin <DATA>/c/m10true/frames/video_0/frame_0001.png <DATA>/c/m10true/frames/video_0/frame_0002.png <DATA>/c/m10true/frames/video_0/frame_0003.png <DATA>/c/m10true/frames/video_0/frame_0004.png <DATA>/c/m10true/frames/video_0/frame_0005.png <DATA>/c/m10true/frames/video_0/frame_0006.png <DATA>/c/m10true/frames/video_0/frame_0007.png <DATA>/c/m10true/frames/vid_0000.png --across 1
+vips black <DATA>/c/m10true/frames/video_1/frame_0007.png 160 120
+vips arrayjoin <DATA>/c/m10true/frames/video_1/frame_0001.png <DATA>/c/m10true/frames/video_1/frame_0002.png <DATA>/c/m10true/frames/video_1/frame_0003.png <DATA>/c/m10true/frames/video_1/frame_0004.png <DATA>/c/m10true/frames/video_1/frame_0005.png <DATA>/c/m10true/frames/video_1/frame_0006.png <DATA>/c/m10true/frames/video_1/same_frame_buff.png --across 1
+vips join <DATA>/c/m10true/frames/video_1/same_frame_buff.png <DATA>/c/m10true/frames/video_1/frame_0007.png <DATA>/c/m10true/frames/vid_0001.png vertical
+vips arrayjoin <DATA>/c/m10true/frames/vid_0000.png <DATA>/c/m10true/frames/vid_0001.png <DATA>/c/m10true/output/final.png --across 2
+vipsheader -f width <DATA>/c/m10true/output/final.png
+vipsheader -f height <DATA>/c/m10true/output/final.png
+vips dzsave <DATA>/c/m10true/output/final.png <DATA>/c/m10true/m10true
+--- files
+m10true.json d822fa27763b52cb2740c1b278fb7d2bc8ea89471c859f0a658d15d11145f9ff
+=== skipping 0true
+200 Content-Type="application/json"
+{"dzi_image":"/m20true/m20true.dzi","folder_name":"m20true","dzi_meta_data":2,"direction":0,"is_reverse":true,"pixel_by_unit_ratio":19.591836734693878,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":[],"full_structure_lengths":[],"frame_lengths":[7,7],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m20true/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m20true/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m20true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m20true/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m20true/frames/video_0/frame_0001.png
+ffmpeg -ss 0.690 -i <DATA>/c/m20true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_0/frame_0002.png
+ffmpeg -ss 1.370 -i <DATA>/c/m20true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_0/frame_0003.png
+ffmpeg -ss 2.060 -i <DATA>/c/m20true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_0/frame_0004.png
+ffmpeg -ss 2.740 -i <DATA>/c/m20true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_0/frame_0005.png
+ffmpeg -ss 3.430 -i <DATA>/c/m20true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_0/frame_0006.png
+ffmpeg -ss 4.120 -i <DATA>/c/m20true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_0/frame_0007.png
+ffmpeg -ss 4.800 -i <DATA>/c/m20true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_0/frame_0008.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m20true/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m20true/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m20true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m20true/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m20true/frames/video_1/frame_0001.png
+ffmpeg -ss 0.690 -i <DATA>/c/m20true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_1/frame_0002.png
+ffmpeg -ss 1.370 -i <DATA>/c/m20true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_1/frame_0003.png
+ffmpeg -ss 2.060 -i <DATA>/c/m20true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_1/frame_0004.png
+ffmpeg -ss 2.740 -i <DATA>/c/m20true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_1/frame_0005.png
+ffmpeg -ss 3.430 -i <DATA>/c/m20true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_1/frame_0006.png
+ffmpeg -ss 4.120 -i <DATA>/c/m20true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_1/frame_0007.png
+ffmpeg -ss 4.800 -i <DATA>/c/m20true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m20true/frames/video_1/frame_0008.png
+vips arrayjoin <DATA>/c/m20true/frames/video_0/frame_0001.png <DATA>/c/m20true/frames/video_0/frame_0002.png <DATA>/c/m20true/frames/video_0/frame_0003.png <DATA>/c/m20true/frames/video_0/frame_0004.png <DATA>/c/m20true/frames/video_0/frame_0005.png <DATA>/c/m20true/frames/video_0/frame_0006.png <DATA>/c/m20true/frames/video_0/frame_0007.png <DATA>/c/m20true/frames/video_0/frame_0008.png <DATA>/c/m20true/frames/vid_0000.png --across 1
+vips arrayjoin <DATA>/c/m20true/frames/video_1/frame_0001.png <DATA>/c/m20true/frames/video_1/frame_0002.png <DATA>/c/m20true/frames/video_1/frame_0003.png <DATA>/c/m20true/frames/video_1/frame_0004.png <DATA>/c/m20true/frames/video_1/frame_0005.png <DATA>/c/m20true/frames/video_1/frame_0006.png <DATA>/c/m20true/frames/video_1/frame_0007.png <DATA>/c/m20true/frames/video_1/frame_0008.png <DATA>/c/m20true/frames/vid_0001.png --across 1
+vips arrayjoin <DATA>/c/m20true/frames/vid_0000.png <DATA>/c/m20true/frames/vid_0001.png <DATA>/c/m20true/output/final.png --across 2
+vipsheader -f width <DATA>/c/m20true/output/final.png
+vipsheader -f height <DATA>/c/m20true/output/final.png
+vips dzsave <DATA>/c/m20true/output/final.png <DATA>/c/m20true/m20true
+--- files
+m20true.json 983f2040619c334e256b6234f777a013852f47e1fc9868412d038c178eb4f745
+=== offsets 0true
+200 Content-Type="application/json"
+{"dzi_image":"/m30true/m30true.dzi","folder_name":"m30true","dzi_meta_data":3,"direction":0,"is_reverse":true,"pixel_by_unit_ratio":24,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["a.csv","b.csv","c.csv"],"full_structure_lengths":[],"frame_lengths":[6,6,6],"offset_values":[5,0,12],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m30true/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m30true/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m30true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m30true/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m30true/frames/video_0/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m30true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_0/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m30true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_0/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m30true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_0/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m30true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_0/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m30true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_0/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m30true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_0/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m30true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_0/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m30true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_0/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m30true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_0/partialFrame.png
+vipsheader -f width <DATA>/c/m30true/frames/video_0/partialFrame.png
+vipsheader -f height <DATA>/c/m30true/frames/video_0/partialFrame.png
+vips crop <DATA>/c/m30true/frames/video_0/partialFrame.png <DATA>/c/m30true/frames/video_0/partialFrame_cropped.png 0 100 160 20
+vips black <DATA>/c/m30true/frames/video_0/temp_blank.png 160 100
+vips join <DATA>/c/m30true/frames/video_0/partialFrame_cropped.png <DATA>/c/m30true/frames/video_0/temp_blank.png <DATA>/c/m30true/frames/video_0/frame_0010.png vertical
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m30true/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m30true/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m30true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m30true/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m30true/frames/video_1/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m30true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_1/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m30true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_1/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m30true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_1/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m30true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_1/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m30true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_1/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m30true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_1/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m30true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_1/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m30true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_1/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m30true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_1/partialFrame.png
+vipsheader -f width <DATA>/c/m30true/frames/video_1/partialFrame.png
+vipsheader -f height <DATA>/c/m30true/frames/video_1/partialFrame.png
+vips crop <DATA>/c/m30true/frames/video_1/partialFrame.png <DATA>/c/m30true/frames/video_1/partialFrame_cropped.png 0 100 160 20
+vips black <DATA>/c/m30true/frames/video_1/temp_blank.png 160 100
+vips join <DATA>/c/m30true/frames/video_1/partialFrame_cropped.png <DATA>/c/m30true/frames/video_1/temp_blank.png <DATA>/c/m30true/frames/video_1/frame_0010.png vertical
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m30true/uploaded_videos/v3.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m30true/uploaded_videos/v3.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m30true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_2/frame_0001.png
+vipsheader -f width <DATA>/c/m30true/frames/video_2/frame_0001.png
+vipsheader -f height <DATA>/c/m30true/frames/video_2/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m30true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_2/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m30true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_2/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m30true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_2/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m30true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_2/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m30true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_2/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m30true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_2/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m30true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_2/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m30true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_2/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m30true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m30true/frames/video_2/partialFrame.png
+vipsheader -f width <DATA>/c/m30true/frames/video_2/partialFrame.png
+vipsheader -f height <DATA>/c/m30true/frames/video_2/partialFrame.png
+vips crop <DATA>/c/m30true/frames/video_2/partialFrame.png <DATA>/c/m30true/frames/video_2/partialFrame_cropped.png 0 100 160 20
+vips black <DATA>/c/m30true/frames/video_2/temp_blank.png 160 100
+vips join <DATA>/c/m30true/frames/video_2/partialFrame_cropped.png <DATA>/c/m30true/frames/video_2/temp_blank.png <DATA>/c/m30true/frames/video_2/frame_0010.png vertical
+vips black <DATA>/c/m30true/frames/video_0/frame_0011.png 160 140
+vips arrayjoin <DATA>/c/m30true/frames/video_0/frame_0001.png <DATA>/c/m30true/frames/video_0/frame_0002.png <DATA>/c/m30true/frames/video_0/frame_0003.png <DATA>/c/m30true/frames/video_0/frame_0004.png <DATA>/c/m30true/frames/video_0/frame_0005.png <DATA>/c/m30true/frames/video_0/frame_0006.png <DATA>/c/m30true/frames/video_0/frame_0007.png <DATA>/c/m30true/frames/video_0/frame_0008.png <DATA>/c/m30true/frames/video_0/frame_0009.png <DATA>/c/m30true/frames/video_0/frame_0010.png <DATA>/c/m30true/frames/video_0/same_frame_buff.png --across 1
+vips join <DATA>/c/m30true/frames/video_0/same_frame_buff.png <DATA>/c/m30true/frames/video_0/frame_0011.png <DATA>/c/m30true/frames/video_0/after_frame_buff.png vertical
+vips black <DATA>/c/m30true/frames/video_0/final_blank_frame_0011.png 160 100
+vips join <DATA>/c/m30true/frames/video_0/final_blank_frame_0011.png <DATA>/c/m30true/frames/video_0/after_frame_buff.png <DATA>/c/m30true/frames/vid_0000.png vertical
+vips black <DATA>/c/m30true/frames/video_1/frame_0011.png 160 240
+vips arrayjoin <DATA>/c/m30true/frames/video_1/frame_0001.png <DATA>/c/m30true/frames/video_1/frame_0002.png <DATA>/c/m30true/frames/video_1/frame_0003.png <DATA>/c/m30true/frames/video_1/frame_0004.png <DATA>/c/m30true/frames/video_1/frame_0005.png <DATA>/c/m30true/frames/video_1/frame_0006.png <DATA>/c/m30true/frames/video_1/frame_0007.png <DATA>/c/m30true/frames/video_1/frame_0008.png <DATA>/c/m30true/frames/video_1/frame_0009.png <DATA>/c/m30true/frames/video_1/frame_0010.png <DATA>/c/m30true/frames/video_1/same_frame_buff.png --across 1
+vips join <DATA>/c/m30true/frames/video_1/same_frame_buff.png <DATA>/c/m30true/frames/video_1/frame_0011.png <DATA>/c/m30true/frames/vid_0001.png vertical
+vips arrayjoin <DATA>/c/m30true/frames/video_2/frame_0001.png <DATA>/c/m30true/frames/video_2/frame_0002.png <DATA>/c/m30true/frames/video_2/frame_0003.png <DATA>/c/m30true/frames/video_2/frame_0004.png <DATA>/c/m30true/frames/video_2/frame_0005.png <DATA>/c/m30true/frames/video_2/frame_0006.png <DATA>/c/m30true/frames/video_2/frame_0007.png <DATA>/c/m30true/frames/video_2/frame_0008.png <DATA>/c/m30true/frames/video_2/frame_0009.png <DATA>/c/m30true/frames/video_2/frame_0010.png <DATA>/c/m30true/frames/video_2/after_frame_buff.png --across 1
+vips black <DATA>/c/m30true/frames/video_2/final_blank_frame_0011.png 160 240
+vips join <DATA>/c/m30true/frames/video_2/final_blank_frame_0011.png <DATA>/c/m30true/frames/video_2/after_frame_buff.png <DATA>/c/m30true/frames/vid_0002.png vertical
+vips arrayjoin <DATA>/c/m30true/frames/vid_0000.png <DATA>/c/m30true/frames/vid_0001.png <DATA>/c/m30true/frames/vid_0002.png <DATA>/c/m30true/output/final.png --across 3
+vipsheader -f width <DATA>/c/m30true/output/final.png
+vipsheader -f height <DATA>/c/m30true/output/final.png
+vips dzsave <DATA>/c/m30true/output/final.png <DATA>/c/m30true/m30true
+--- files
+m30true.json b2e9d979fd16ced2198cdafed3187575ecde4709fba8a10be07d48accfc033fd
+uploaded_csvs/a.csv 5496f2d9464f8d0b3758c1c4093e6bcc3ac114b293bfa8809b5a65c67458a0b5
+uploaded_csvs/b.csv 98ac4f33a9c23676b6bf89aca10951f5d93ef8f468673e342d3ddadb84fd4b9b
+uploaded_csvs/c.csv ccb16cfa25780695f55b074c31795b8c515a10fd1b4e8cfe6815121a4e349194
+=== extracted 0true
+200 Content-Type="application/json"
+{"dzi_image":"/m40true/m40true.dzi","folder_name":"m40true","dzi_meta_data":4,"direction":0,"is_reverse":true,"pixel_by_unit_ratio":72,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["v1.csv"],"full_structure_lengths":[],"frame_lengths":[3],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160}]}
+--- commands
+extractCSV -af <DATA>/c/m40true/uploaded_videos
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m40true/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m40true/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m40true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m40true/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m40true/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m40true/frames/video_0/frame_0001.png
+ffmpeg -ss 3.000 -i <DATA>/c/m40true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m40true/frames/video_0/frame_0002.png
+ffmpeg -ss 4.900 -i <DATA>/c/m40true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m40true/frames/video_0/partialFrame.png
+vipsheader -f width <DATA>/c/m40true/frames/video_0/partialFrame.png
+vipsheader -f height <DATA>/c/m40true/frames/video_0/partialFrame.png
+vips crop <DATA>/c/m40true/frames/video_0/partialFrame.png <DATA>/c/m40true/frames/video_0/partialFrame_cropped.png 0 44 160 76
+vips black <DATA>/c/m40true/frames/video_0/temp_blank.png 160 44
+vips join <DATA>/c/m40true/frames/video_0/partialFrame_cropped.png <DATA>/c/m40true/frames/video_0/temp_blank.png <DATA>/c/m40true/frames/video_0/frame_0003.png vertical
+vips arrayjoin <DATA>/c/m40true/frames/video_0/frame_0001.png <DATA>/c/m40true/frames/video_0/frame_0002.png <DATA>/c/m40true/frames/video_0/frame_0003.png <DATA>/c/m40true/frames/vid_0000.png --across 1
+vips arrayjoin <DATA>/c/m40true/frames/vid_0000.png <DATA>/c/m40true/output/final.png --across 1
+vipsheader -f width <DATA>/c/m40true/output/final.png
+vipsheader -f height <DATA>/c/m40true/output/final.png
+vips dzsave <DATA>/c/m40true/output/final.png <DATA>/c/m40true/m40true
+--- files
+m40true.json 39ec8cb93aa399d6cff7a6766afe3866292b16f96fc756774ab8bbb8d612fb32
+uploaded_csvs/v1.csv 92316a6754f85c1a6336573ec9c76b42e4ed8b9485c362c5ca956ba7cd43e531
+=== csv 1false
+200 Content-Type="application/json"
+{"dzi_image":"/m01false/m01false.dzi","folder_name":"m01false","dzi_meta_data":0,"direction":1,"is_reverse":false,"pixel_by_unit_ratio":25.6,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["a.csv","b.csv","c.csv"],"full_structure_lengths":[],"frame_lengths":[7,4,9],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m01false/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m01false/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m01false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m01false/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m01false/frames/video_0/frame_0001.png
+ffmpeg -ss 0.700 -i <DATA>/c/m01false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_0/frame_0002.png
+ffmpeg -ss 1.400 -i <DATA>/c/m01false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_0/frame_0003.png
+ffmpeg -ss 2.100 -i <DATA>/c/m01false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_0/frame_0004.png
+ffmpeg -ss 2.800 -i <DATA>/c/m01false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_0/frame_0005.png
+ffmpeg -ss 3.500 -i <DATA>/c/m01false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_0/frame_0006.png
+ffmpeg -ss 4.200 -i <DATA>/c/m01false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_0/frame_0007.png
+ffmpeg -ss 4.850 -i <DATA>/c/m01false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_0/frame_0008.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m01false/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m01false/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m01false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m01false/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m01false/frames/video_1/frame_0001.png
+ffmpeg -ss 0.548 -i <DATA>/c/m01false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_1/frame_0002.png
+ffmpeg -ss 1.096 -i <DATA>/c/m01false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_1/frame_0003.png
+ffmpeg -ss 1.644 -i <DATA>/c/m01false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_1/frame_0004.png
+ffmpeg -ss 2.192 -i <DATA>/c/m01false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_1/frame_0005.png
+ffmpeg -ss 2.740 -i <DATA>/c/m01false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_1/frame_0006.png
+ffmpeg -ss 3.288 -i <DATA>/c/m01false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_1/frame_0007.png
+ffmpeg -ss 3.836 -i <DATA>/c/m01false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_1/frame_0008.png
+ffmpeg -ss 4.384 -i <DATA>/c/m01false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_1/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m01false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_1/partialFrame.png
+vipsheader -f width <DATA>/c/m01false/frames/video_1/partialFrame.png
+vipsheader -f height <DATA>/c/m01false/frames/video_1/partialFrame.png
+vips crop <DATA>/c/m01false/frames/video_1/partialFrame.png <DATA>/c/m01false/frames/video_1/partialFrame_cropped.png 10 0 150 120
+vips black <DATA>/c/m01false/frames/video_1/temp_blank.png 10 120
+vips join <DATA>/c/m01false/frames/video_1/temp_blank.png <DATA>/c/m01false/frames/video_1/partialFrame_cropped.png <DATA>/c/m01false/frames/video_1/frame_0010.png horizontal
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m01false/uploaded_videos/v3.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m01false/uploaded_videos/v3.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m01false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_2/frame_0001.png
+vipsheader -f width <DATA>/c/m01false/frames/video_2/frame_0001.png
+vipsheader -f height <DATA>/c/m01false/frames/video_2/frame_0001.png
+ffmpeg -ss 0.692 -i <DATA>/c/m01false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_2/frame_0002.png
+ffmpeg -ss 1.385 -i <DATA>/c/m01false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_2/frame_0003.png
+ffmpeg -ss 2.077 -i <DATA>/c/m01false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_2/frame_0004.png
+ffmpeg -ss 2.769 -i <DATA>/c/m01false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_2/frame_0005.png
+ffmpeg -ss 3.462 -i <DATA>/c/m01false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_2/frame_0006.png
+ffmpeg -ss 4.154 -i <DATA>/c/m01false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_2/frame_0007.png
+ffmpeg -ss 4.846 -i <DATA>/c/m01false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_2/frame_0008.png
+ffmpeg -ss 4.900 -i <DATA>/c/m01false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01false/frames/video_2/partialFrame.png
+vipsheader -f width <DATA>/c/m01false/frames/video_2/partialFrame.png
+vipsheader -f height <DATA>/c/m01false/frames/video_2/partialFrame.png
+vips crop <DATA>/c/m01false/frames/video_2/partialFrame.png <DATA>/c/m01false/frames/video_2/partialFrame_cropped.png 148 0 12 120
+vips black <DATA>/c/m01false/frames/video_2/temp_blank.png 148 120
+vips join <DATA>/c/m01false/frames/video_2/temp_blank.png <DATA>/c/m01false/frames/video_2/partialFrame_cropped.png <DATA>/c/m01false/frames/video_2/frame_0009.png horizontal
+vips black <DATA>/c/m01false/frames/video_0/frame_0009.png 320 120
+vips arrayjoin <DATA>/c/m01false/frames/video_0/frame_0001.png <DATA>/c/m01false/frames/video_0/frame_0002.png <DATA>/c/m01false/frames/video_0/frame_0003.png <DATA>/c/m01false/frames/video_0/frame_0004.png <DATA>/c/m01false/frames/video_0/frame_0005.png <DATA>/c/m01false/frames/video_0/frame_0006.png <DATA>/c/m01false/frames/video_0/frame_0007.png <DATA>/c/m01false/frames/video_0/frame_0008.png <DATA>/c/m01false/frames/video_0/same_frame_buff.png --across 8
+vips join <DATA>/c/m01false/frames/video_0/same_frame_buff.png <DATA>/c/m01false/frames/video_0/frame_0009.png <DATA>/c/m01false/frames/vid_0000.png horizontal
+vips arrayjoin <DATA>/c/m01false/frames/video_1/frame_0001.png <DATA>/c/m01false/frames/video_1/frame_0002.png <DATA>/c/m01false/frames/video_1/frame_0003.png <DATA>/c/m01false/frames/video_1/frame_0004.png <DATA>/c/m01false/frames/video_1/frame_0005.png <DATA>/c/m01false/frames/video_1/frame_0006.png <DATA>/c/m01false/frames/video_1/frame_0007.png <DATA>/c/m01false/frames/video_1/frame_0008.png <DATA>/c/m01false/frames/video_1/frame_0009.png <DATA>/c/m01false/frames/video_1/frame_0010.png <DATA>/c/m01false/frames/vid_0001.png --across 10
+vips black <DATA>/c/m01false/frames/video_2/frame_0010.png 160 120
+vips arrayjoin <DATA>/c/m01false/frames/video_2/frame_0001.png <DATA>/c/m01false/frames/video_2/frame_0002.png <DATA>/c/m01false/frames/video_2/frame_0003.png <DATA>/c/m01false/frames/video_2/frame_0004.png <DATA>/c/m01false/frames/video_2/frame_0005.png <DATA>/c/m01false/frames/video_2/frame_0006.png <DATA>/c/m01false/frames/video_2/frame_0007.png <DATA>/c/m01false/frames/video_2/frame_0008.png <DATA>/c/m01false/frames/video_2/frame_0009.png <DATA>/c/m01false/frames/video_2/same_frame_buff.png --across 9
+vips join <DATA>/c/m01false/frames/video_2/same_frame_buff.png <DATA>/c/m01false/frames/video_2/frame_0010.png <DATA>/c/m01false/frames/vid_0002.png horizontal
+vips arrayjoin <DATA>/c/m01false/frames/vid_0000.png <DATA>/c/m01false/frames/vid_0001.png <DATA>/c/m01false/frames/vid_0002.png <DATA>/c/m01false/output/final.png --across 1
+vipsheader -f width <DATA>/c/m01false/output/final.png
+vipsheader -f height <DATA>/c/m01false/output/final.png
+vips dzsave <DATA>/c/m01false/output/final.png <DATA>/c/m01false/m01false
+--- files
+m01false.json 61376e906db3ee8d762660441251573f51eeaddc07f327a45e7f546e718e0330
+uploaded_csvs/a.csv 5496f2d9464f8d0b3758c1c4093e6bcc3ac114b293bfa8809b5a65c67458a0b5
+uploaded_csvs/b.csv 98ac4f33a9c23676b6bf89aca10951f5d93ef8f468673e342d3ddadb84fd4b9b
+uploaded_csvs/c.csv ccb16cfa25780695f55b074c31795b8c515a10fd1b4e8cfe6815121a4e349194
+=== structure 1false
+200 Content-Type="application/json"
+{"dzi_image":"/m11false/m11false.dzi","folder_name":"m11false","dzi_meta_data":1,"direction":1,"is_reverse":false,"pixel_by_unit_ratio":31.11111111111111,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":[],"full_structure_lengths":[40,33],"frame_lengths":[6,6],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m11false/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m11false/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m11false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m11false/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m11false/frames/video_0/frame_0001.png
+ffmpeg -ss 0.740 -i <DATA>/c/m11false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_0/frame_0002.png
+ffmpeg -ss 1.470 -i <DATA>/c/m11false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_0/frame_0003.png
+ffmpeg -ss 2.210 -i <DATA>/c/m11false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_0/frame_0004.png
+ffmpeg -ss 2.940 -i <DATA>/c/m11false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_0/frame_0005.png
+ffmpeg -ss 3.680 -i <DATA>/c/m11false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_0/frame_0006.png
+ffmpeg -ss 4.410 -i <DATA>/c/m11false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_0/frame_0007.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m11false/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m11false/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m11false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m11false/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m11false/frames/video_1/frame_0001.png
+ffmpeg -ss 0.890 -i <DATA>/c/m11false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_1/frame_0002.png
+ffmpeg -ss 1.780 -i <DATA>/c/m11false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_1/frame_0003.png
+ffmpeg -ss 2.670 -i <DATA>/c/m11false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_1/frame_0004.png
+ffmpeg -ss 3.560 -i <DATA>/c/m11false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_1/frame_0005.png
+ffmpeg -ss 4.450 -i <DATA>/c/m11false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11false/frames/video_1/frame_0006.png
+vips arrayjoin <DATA>/c/m11false/frames/video_0/frame_0001.png <DATA>/c/m11false/frames/video_0/frame_0002.png <DATA>/c/m11false/frames/video_0/frame_0003.png <DATA>/c/m11false/frames/video_0/frame_0004.png <DATA>/c/m11false/frames/video_0/frame_0005.png <DATA>/c/m11false/frames/video_0/frame_0006.png <DATA>/c/m11false/frames/video_0/frame_0007.png <DATA>/c/m11false/frames/vid_0000.png --across 7
+vips black <DATA>/c/m11false/frames/video_1/frame_0007.png 160 120
+vips arrayjoin <DATA>/c/m11false/frames/video_1/frame_0001.png <DATA>/c/m11false/frames/video_1/frame_0002.png <DATA>/c/m11false/frames/video_1/frame_0003.png <DATA>/c/m11false/frames/video_1/frame_0004.png <DATA>/c/m11false/frames/video_1/frame_0005.png <DATA>/c/m11false/frames/video_1/frame_0006.png <DATA>/c/m11false/frames/video_1/same_frame_buff.png --across 6
+vips join <DATA>/c/m11false/frames/video_1/same_frame_buff.png <DATA>/c/m11false/frames/video_1/frame_0007.png <DATA>/c/m11false/frames/vid_0001.png horizontal
+vips arrayjoin <DATA>/c/m11false/frames/vid_0000.png <DATA>/c/m11false/frames/vid_0001.png <DATA>/c/m11false/output/final.png --across 1
+vipsheader -f width <DATA>/c/m11false/output/final.png
+vipsheader -f height <DATA>/c/m11false/output/final.png
+vips dzsave <DATA>/c/m11false/output/final.png <DATA>/c/m11false/m11false
+--- files
+m11false.json 33930a9e9d542d685b5d46824aafbb18389202e14386757a7d2f1a284bb4b434
+=== skipping 1false
+200 Content-Type="application/json"
+{"dzi_image":"/m21false/m21false.dzi","folder_name":"m21false","dzi_meta_data":2,"direction":1,"is_reverse":false,"pixel_by_unit_ratio":26.122448979591837,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":[],"full_structure_lengths":[],"frame_lengths":[7,7],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m21false/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m21false/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m21false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m21false/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m21false/frames/video_0/frame_0001.png
+ffmpeg -ss 0.690 -i <DATA>/c/m21false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_0/frame_0002.png
+ffmpeg -ss 1.370 -i <DATA>/c/m21false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_0/frame_0003.png
+ffmpeg -ss 2.060 -i <DATA>/c/m21false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_0/frame_0004.png
+ffmpeg -ss 2.740 -i <DATA>/c/m21false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_0/frame_0005.png
+ffmpeg -ss 3.430 -i <DATA>/c/m21false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_0/frame_0006.png
+ffmpeg -ss 4.120 -i <DATA>/c/m21false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_0/frame_0007.png
+ffmpeg -ss 4.800 -i <DATA>/c/m21false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_0/frame_0008.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m21false/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m21false/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m21false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m21false/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m21false/frames/video_1/frame_0001.png
+ffmpeg -ss 0.690 -i <DATA>/c/m21false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_1/frame_0002.png
+ffmpeg -ss 1.370 -i <DATA>/c/m21false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_1/frame_0003.png
+ffmpeg -ss 2.060 -i <DATA>/c/m21false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_1/frame_0004.png
+ffmpeg -ss 2.740 -i <DATA>/c/m21false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_1/frame_0005.png
+ffmpeg -ss 3.430 -i <DATA>/c/m21false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_1/frame_0006.png
+ffmpeg -ss 4.120 -i <DATA>/c/m21false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_1/frame_0007.png
+ffmpeg -ss 4.800 -i <DATA>/c/m21false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21false/frames/video_1/frame_0008.png
+vips arrayjoin <DATA>/c/m21false/frames/video_0/frame_0001.png <DATA>/c/m21false/frames/video_0/frame_0002.png <DATA>/c/m21false/frames/video_0/frame_0003.png <DATA>/c/m21false/frames/video_0/frame_0004.png <DATA>/c/m21false/frames/video_0/frame_0005.png <DATA>/c/m21false/frames/video_0/frame_0006.png <DATA>/c/m21false/frames/video_0/frame_0007.png <DATA>/c/m21false/frames/video_0/frame_0008.png <DATA>/c/m21false/frames/vid_0000.png --across 8
+vips arrayjoin <DATA>/c/m21false/frames/video_1/frame_0001.png <DATA>/c/m21false/frames/video_1/frame_0002.png <DATA>/c/m21false/frames/video_1/frame_0003.png <DATA>/c/m21false/frames/video_1/frame_0004.png <DATA>/c/m21false/frames/video_1/frame_0005.png <DATA>/c/m21false/frames/video_1/frame_0006.png <DATA>/c/m21false/frames/video_1/frame_0007.png <DATA>/c/m21false/frames/video_1/frame_0008.png <DATA>/c/m21false/frames/vid_0001.png --across 8
+vips arrayjoin <DATA>/c/m21false/frames/vid_0000.png <DATA>/c/m21false/frames/vid_0001.png <DATA>/c/m21false/output/final.png --across 1
+vipsheader -f width <DATA>/c/m21false/output/final.png
+vipsheader -f height <DATA>/c/m21false/output/final.png
+vips dzsave <DATA>/c/m21false/output/final.png <DATA>/c/m21false/m21false
+--- files
+m21false.json f8a8f60b4967d89af80e9e3f92aa3884f4c17015159ccb3251ebee559ca1e99c
+=== offsets 1false
+200 Content-Type="application/json"
+{"dzi_image":"/m31false/m31false.dzi","folder_name":"m31false","dzi_meta_data":3,"direction":1,"is_reverse":false,"pixel_by_unit_ratio":32,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["a.csv","b.csv","c.csv"],"full_structure_lengths":[],"frame_lengths":[6,6,6],"offset_values":[5,0,12],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m31false/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m31false/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m31false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m31false/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m31false/frames/video_0/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m31false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_0/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m31false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_0/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m31false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_0/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m31false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_0/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m31false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_0/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m31false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_0/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m31false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_0/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m31false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_0/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m31false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_0/partialFrame.png
+vipsheader -f width <DATA>/c/m31false/frames/video_0/partialFrame.png
+vipsheader -f height <DATA>/c/m31false/frames/video_0/partialFrame.png
+vips crop <DATA>/c/m31false/frames/video_0/partialFrame.png <DATA>/c/m31false/frames/video_0/partialFrame_cropped.png 134 0 26 120
+vips black <DATA>/c/m31false/frames/video_0/temp_blank.png 134 120
+vips join <DATA>/c/m31false/frames/video_0/temp_blank.png <DATA>/c/m31false/frames/video_0/partialFrame_cropped.png <DATA>/c/m31false/frames/video_0/frame_0010.png horizontal
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m31false/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m31false/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m31false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m31false/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m31false/frames/video_1/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m31false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_1/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m31false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_1/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m31false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_1/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m31false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_1/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m31false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_1/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m31false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_1/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m31false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_1/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m31false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_1/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m31false/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_1/partialFrame.png
+vipsheader -f width <DATA>/c/m31false/frames/video_1/partialFrame.png
+vipsheader -f height <DATA>/c/m31false/frames/video_1/partialFrame.png
+vips crop <DATA>/c/m31false/frames/video_1/partialFrame.png <DATA>/c/m31false/frames/video_1/partialFrame_cropped.png 0 0 26 120
+vips black <DATA>/c/m31false/frames/video_1/temp_blank.png 134 120
+vips join <DATA>/c/m31false/frames/video_1/temp_blank.png <DATA>/c/m31false/frames/video_1/partialFrame_cropped.png <DATA>/c/m31false/frames/video_1/frame_0010.png horizontal
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m31false/uploaded_videos/v3.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m31false/uploaded_videos/v3.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m31false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_2/frame_0001.png
+vipsheader -f width <DATA>/c/m31false/frames/video_2/frame_0001.png
+vipsheader -f height <DATA>/c/m31false/frames/video_2/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m31false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_2/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m31false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_2/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m31false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_2/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m31false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_2/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m31false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_2/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m31false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_2/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m31false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_2/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m31false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_2/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m31false/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31false/frames/video_2/partialFrame.png
+vipsheader -f width <DATA>/c/m31false/frames/video_2/partialFrame.png
+vipsheader -f height <DATA>/c/m31false/frames/video_2/partialFrame.png
+vips crop <DATA>/c/m31false/frames/video_2/partialFrame.png <DATA>/c/m31false/frames/video_2/partialFrame_cropped.png 134 0 26 120
+vips black <DATA>/c/m31false/frames/video_2/temp_blank.png 134 120
+vips join <DATA>/c/m31false/frames/video_2/temp_blank.png <DATA>/c/m31false/frames/video_2/partialFrame_cropped.png <DATA>/c/m31false/frames/video_2/frame_0010.png horizontal
+vips black <DATA>/c/m31false/frames/video_0/frame_0011.png 187 120
+vips arrayjoin <DATA>/c/m31false/frames/video_0/frame_0001.png <DATA>/c/m31false/frames/video_0/frame_0002.png <DATA>/c/m31false/frames/video_0/frame_0003.png <DATA>/c/m31false/frames/video_0/frame_0004.png <DATA>/c/m31false/frames/video_0/frame_0005.png <DATA>/c/m31false/frames/video_0/frame_0006.png <DATA>/c/m31false/frames/video_0/frame_0007.png <DATA>/c/m31false/frames/video_0/frame_0008.png <DATA>/c/m31false/frames/video_0/frame_0009.png <DATA>/c/m31false/frames/video_0/frame_0010.png <DATA>/c/m31false/frames/video_0/same_frame_buff.png --across 10
+vips join <DATA>/c/m31false/frames/video_0/same_frame_buff.png <DATA>/c/m31false/frames/video_0/frame_0011.png <DATA>/c/m31false/frames/video_0/after_frame_buff.png horizontal
+vips black <DATA>/c/m31false/frames/video_0/final_blank_frame_0011.png 133 120
+vips join <DATA>/c/m31false/frames/video_0/final_blank_frame_0011.png <DATA>/c/m31false/frames/video_0/after_frame_buff.png <DATA>/c/m31false/frames/vid_0000.png horizontal
+vips black <DATA>/c/m31false/frames/video_1/frame_0011.png 320 120
+vips arrayjoin <DATA>/c/m31false/frames/video_1/frame_0010.png <DATA>/c/m31false/frames/video_1/frame_0009.png <DATA>/c/m31false/frames/video_1/frame_0008.png <DATA>/c/m31false/frames/video_1/frame_0007.png <DATA>/c/m31false/frames/video_1/frame_0006.png <DATA>/c/m31false/frames/video_1/frame_0005.png <DATA>/c/m31false/frames/video_1/frame_0004.png <DATA>/c/m31false/frames/video_1/frame_0003.png <DATA>/c/m31false/frames/video_1/frame_0002.png <DATA>/c/m31false/frames/video_1/frame_0001.png <DATA>/c/m31false/frames/video_1/same_frame_buff.png --across 10
+vips join <DATA>/c/m31false/frames/video_1/frame_0011.png <DATA>/c/m31false/frames/video_1/same_frame_buff.png <DATA>/c/m31false/frames/vid_0001.png horizontal
+vips arrayjoin <DATA>/c/m31false/frames/video_2/frame_0001.png <DATA>/c/m31false/frames/video_2/frame_0002.png <DATA>/c/m31false/frames/video_2/frame_0003.png <DATA>/c/m31false/frames/video_2/frame_0004.png <DATA>/c/m31false/frames/video_2/frame_0005.png <DATA>/c/m31false/frames/video_2/frame_0006.png <DATA>/c/m31false/frames/video_2/frame_0007.png <DATA>/c/m31false/frames/video_2/frame_0008.png <DATA>/c/m31false/frames/video_2/frame_0009.png <DATA>/c/m31false/frames/video_2/frame_0010.png <DATA>/c/m31false/frames/video_2/after_frame_buff.png --across 10
+vips black <DATA>/c/m31false/frames/video_2/final_blank_frame_0011.png 320 120
+vips join <DATA>/c/m31false/frames/video_2/final_blank_frame_0011.png <DATA>/c/m31false/frames/video_2/after_frame_buff.png <DATA>/c/m31false/frames/vid_0002.png horizontal
+vips arrayjoin <DATA>/c/m31false/frames/vid_0000.png <DATA>/c/m31false/frames/vid_0001.png <DATA>/c/m31false/frames/vid_0002.png <DATA>/c/m31false/output/final.png --across 1
+vipsheader -f width <DATA>/c/m31false/output/final.png
+vipsheader -f height <DATA>/c/m31false/output/final.png
+vips dzsave <DATA>/c/m31false/output/final.png <DATA>/c/m31false/m31false
+--- files
+m31false.json 2b81a1a830427b1ab4bdf9199bc83dd7b603fa08217f3418c35cadb76c9df58d
+uploaded_csvs/a.csv 5496f2d9464f8d0b3758c1c4093e6bcc3ac114b293bfa8809b5a65c67458a0b5
+uploaded_csvs/b.csv 98ac4f33a9c23676b6bf89aca10951f5d93ef8f468673e342d3ddadb84fd4b9b
+uploaded_csvs/c.csv ccb16cfa25780695f55b074c31795b8c515a10fd1b4e8cfe6815121a4e349194
+=== extracted 1false
+200 Content-Type="application/json"
+{"dzi_image":"/m41false/m41false.dzi","folder_name":"m41false","dzi_meta_data":4,"direction":1,"is_reverse":false,"pixel_by_unit_ratio":96,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["v1.csv"],"full_structure_lengths":[],"frame_lengths":[3],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160}]}
+--- commands
+extractCSV -af <DATA>/c/m41false/uploaded_videos
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m41false/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m41false/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m41false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m41false/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m41false/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m41false/frames/video_0/frame_0001.png
+ffmpeg -ss 3.000 -i <DATA>/c/m41false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m41false/frames/video_0/frame_0002.png
+ffmpeg -ss 4.900 -i <DATA>/c/m41false/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m41false/frames/video_0/partialFrame.png
+vipsheader -f width <DATA>/c/m41false/frames/video_0/partialFrame.png
+vipsheader -f height <DATA>/c/m41false/frames/video_0/partialFrame.png
+vips crop <DATA>/c/m41false/frames/video_0/partialFrame.png <DATA>/c/m41false/frames/video_0/partialFrame_cropped.png 59 0 101 120
+vips black <DATA>/c/m41false/frames/video_0/temp_blank.png 59 120
+vips join <DATA>/c/m41false/frames/video_0/temp_blank.png <DATA>/c/m41false/frames/video_0/partialFrame_cropped.png <DATA>/c/m41false/frames/video_0/frame_0003.png horizontal
+vips arrayjoin <DATA>/c/m41false/frames/video_0/frame_0001.png <DATA>/c/m41false/frames/video_0/frame_0002.png <DATA>/c/m41false/frames/video_0/frame_0003.png <DATA>/c/m41false/frames/vid_0000.png --across 3
+vips arrayjoin <DATA>/c/m41false/frames/vid_0000.png <DATA>/c/m41false/output/final.png --across 1
+vipsheader -f width <DATA>/c/m41false/output/final.png
+vipsheader -f height <DATA>/c/m41false/output/final.png
+vips dzsave <DATA>/c/m41false/output/final.png <DATA>/c/m41false/m41false
+--- files
+m41false.json 5ea03323618b41dbb8ec66cd52c0c3c7ccbed511a98b816c3c89e593813a75ba
+uploaded_csvs/v1.csv 92316a6754f85c1a6336573ec9c76b42e4ed8b9485c362c5ca956ba7cd43e531
+=== csv 1true
+200 Content-Type="application/json"
+{"dzi_image":"/m01true/m01true.dzi","folder_name":"m01true","dzi_meta_data":0,"direction":1,"is_reverse":true,"pixel_by_unit_ratio":25.6,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["a.csv","b.csv","c.csv"],"full_structure_lengths":[],"frame_lengths":[7,4,9],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m01true/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m01true/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m01true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m01true/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m01true/frames/video_0/frame_0001.png
+ffmpeg -ss 0.700 -i <DATA>/c/m01true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_0/frame_0002.png
+ffmpeg -ss 1.400 -i <DATA>/c/m01true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_0/frame_0003.png
+ffmpeg -ss 2.100 -i <DATA>/c/m01true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_0/frame_0004.png
+ffmpeg -ss 2.800 -i <DATA>/c/m01true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_0/frame_0005.png
+ffmpeg -ss 3.500 -i <DATA>/c/m01true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_0/frame_0006.png
+ffmpeg -ss 4.200 -i <DATA>/c/m01true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_0/frame_0007.png
+ffmpeg -ss 4.850 -i <DATA>/c/m01true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_0/frame_0008.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m01true/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m01true/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m01true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m01true/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m01true/frames/video_1/frame_0001.png
+ffmpeg -ss 0.548 -i <DATA>/c/m01true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_1/frame_0002.png
+ffmpeg -ss 1.096 -i <DATA>/c/m01true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_1/frame_0003.png
+ffmpeg -ss 1.644 -i <DATA>/c/m01true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_1/frame_0004.png
+ffmpeg -ss 2.192 -i <DATA>/c/m01true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_1/frame_0005.png
+ffmpeg -ss 2.740 -i <DATA>/c/m01true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_1/frame_0006.png
+ffmpeg -ss 3.288 -i <DATA>/c/m01true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_1/frame_0007.png
+ffmpeg -ss 3.836 -i <DATA>/c/m01true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_1/frame_0008.png
+ffmpeg -ss 4.384 -i <DATA>/c/m01true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_1/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m01true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_1/partialFrame.png
+vipsheader -f width <DATA>/c/m01true/frames/video_1/partialFrame.png
+vipsheader -f height <DATA>/c/m01true/frames/video_1/partialFrame.png
+vips crop <DATA>/c/m01true/frames/video_1/partialFrame.png <DATA>/c/m01true/frames/video_1/partialFrame_cropped.png 0 0 150 120
+vips black <DATA>/c/m01true/frames/video_1/temp_blank.png 10 120
+vips join <DATA>/c/m01true/frames/video_1/temp_blank.png <DATA>/c/m01true/frames/video_1/partialFrame_cropped.png <DATA>/c/m01true/frames/video_1/frame_0010.png horizontal
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m01true/uploaded_videos/v3.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m01true/uploaded_videos/v3.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m01true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_2/frame_0001.png
+vipsheader -f width <DATA>/c/m01true/frames/video_2/frame_0001.png
+vipsheader -f height <DATA>/c/m01true/frames/video_2/frame_0001.png
+ffmpeg -ss 0.692 -i <DATA>/c/m01true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_2/frame_0002.png
+ffmpeg -ss 1.385 -i <DATA>/c/m01true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_2/frame_0003.png
+ffmpeg -ss 2.077 -i <DATA>/c/m01true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_2/frame_0004.png
+ffmpeg -ss 2.769 -i <DATA>/c/m01true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_2/frame_0005.png
+ffmpeg -ss 3.462 -i <DATA>/c/m01true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_2/frame_0006.png
+ffmpeg -ss 4.154 -i <DATA>/c/m01true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_2/frame_0007.png
+ffmpeg -ss 4.846 -i <DATA>/c/m01true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_2/frame_0008.png
+ffmpeg -ss 4.900 -i <DATA>/c/m01true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m01true/frames/video_2/partialFrame.png
+vipsheader -f width <DATA>/c/m01true/frames/video_2/partialFrame.png
+vipsheader -f height <DATA>/c/m01true/frames/video_2/partialFrame.png
+vips crop <DATA>/c/m01true/frames/video_2/partialFrame.png <DATA>/c/m01true/frames/video_2/partialFrame_cropped.png 0 0 12 120
+vips black <DATA>/c/m01true/frames/video_2/temp_blank.png 148 120
+vips join <DATA>/c/m01true/frames/video_2/temp_blank.png <DATA>/c/m01true/frames/video_2/partialFrame_cropped.png <DATA>/c/m01true/frames/video_2/frame_0009.png horizontal
+vips black <DATA>/c/m01true/frames/video_0/frame_0009.png 320 120
+vips arrayjoin <DATA>/c/m01true/frames/video_0/frame_0008.png <DATA>/c/m01true/frames/video_0/frame_0007.png <DATA>/c/m01true/frames/video_0/frame_0006.png <DATA>/c/m01true/frames/video_0/frame_0005.png <DATA>/c/m01true/frames/video_0/frame_0004.png <DATA>/c/m01true/frames/video_0/frame_0003.png <DATA>/c/m01true/frames/video_0/frame_0002.png <DATA>/c/m01true/frames/video_0/frame_0001.png <DATA>/c/m01true/frames/video_0/same_frame_buff.png --across 8
+vips join <DATA>/c/m01true/frames/video_0/frame_0009.png <DATA>/c/m01true/frames/video_0/same_frame_buff.png <DATA>/c/m01true/frames/vid_0000.png horizontal
+vips arrayjoin <DATA>/c/m01true/frames/video_1/frame_0010.png <DATA>/c/m01true/frames/video_1/frame_0009.png <DATA>/c/m01true/frames/video_1/frame_0008.png <DATA>/c/m01true/frames/video_1/frame_0007.png <DATA>/c/m01true/frames/video_1/frame_0006.png <DATA>/c/m01true/frames/video_1/frame_0005.png <DATA>/c/m01true/frames/video_1/frame_0004.png <DATA>/c/m01true/frames/video_1/frame_0003.png <DATA>/c/m01true/frames/video_1/frame_0002.png <DATA>/c/m01true/frames/video_1/frame_0001.png <DATA>/c/m01true/frames/vid_0001.png --across 10
+vips black <DATA>/c/m01true/frames/video_2/frame_0010.png 160 120
+vips arrayjoin <DATA>/c/m01true/frames/video_2/frame_0009.png <DATA>/c/m01true/frames/video_2/frame_0008.png <DATA>/c/m01true/frames/video_2/frame_0007.png <DATA>/c/m01true/frames/video_2/frame_0006.png <DATA>/c/m01true/frames/video_2/frame_0005.png <DATA>/c/m01true/frames/video_2/frame_0004.png <DATA>/c/m01true/frames/video_2/frame_0003.png <DATA>/c/m01true/frames/video_2/frame_0002.png <DATA>/c/m01true/frames/video_2/frame_0001.png <DATA>/c/m01true/frames/video_2/same_frame_buff.png --across 9
+vips join <DATA>/c/m01true/frames/video_2/frame_0010.png <DATA>/c/m01true/frames/video_2/same_frame_buff.png <DATA>/c/m01true/frames/vid_0002.png horizontal
+vips arrayjoin <DATA>/c/m01true/frames/vid_0000.png <DATA>/c/m01true/frames/vid_0001.png <DATA>/c/m01true/frames/vid_0002.png <DATA>/c/m01true/output/final.png --across 1
+vipsheader -f width <DATA>/c/m01true/output/final.png
+vipsheader -f height <DATA>/c/m01true/output/final.png
+vips dzsave <DATA>/c/m01true/output/final.png <DATA>/c/m01true/m01true
+--- files
+m01true.json c2b8f97f6d088441fd5493d9fc159090e25e5f07fdf6e3007a053c53ba6279c4
+uploaded_csvs/a.csv 5496f2d9464f8d0b3758c1c4093e6bcc3ac114b293bfa8809b5a65c67458a0b5
+uploaded_csvs/b.csv 98ac4f33a9c23676b6bf89aca10951f5d93ef8f468673e342d3ddadb84fd4b9b
+uploaded_csvs/c.csv ccb16cfa25780695f55b074c31795b8c515a10fd1b4e8cfe6815121a4e349194
+=== structure 1true
+200 Content-Type="application/json"
+{"dzi_image":"/m11true/m11true.dzi","folder_name":"m11true","dzi_meta_data":1,"direction":1,"is_reverse":true,"pixel_by_unit_ratio":31.11111111111111,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":[],"full_structure_lengths":[40,33],"frame_lengths":[6,6],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m11true/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m11true/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m11true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m11true/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m11true/frames/video_0/frame_0001.png
+ffmpeg -ss 0.740 -i <DATA>/c/m11true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_0/frame_0002.png
+ffmpeg -ss 1.470 -i <DATA>/c/m11true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_0/frame_0003.png
+ffmpeg -ss 2.210 -i <DATA>/c/m11true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_0/frame_0004.png
+ffmpeg -ss 2.940 -i <DATA>/c/m11true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_0/frame_0005.png
+ffmpeg -ss 3.680 -i <DATA>/c/m11true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_0/frame_0006.png
+ffmpeg -ss 4.410 -i <DATA>/c/m11true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_0/frame_0007.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m11true/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m11true/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m11true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m11true/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m11true/frames/video_1/frame_0001.png
+ffmpeg -ss 0.890 -i <DATA>/c/m11true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_1/frame_0002.png
+ffmpeg -ss 1.780 -i <DATA>/c/m11true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_1/frame_0003.png
+ffmpeg -ss 2.670 -i <DATA>/c/m11true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_1/frame_0004.png
+ffmpeg -ss 3.560 -i <DATA>/c/m11true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_1/frame_0005.png
+ffmpeg -ss 4.450 -i <DATA>/c/m11true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m11true/frames/video_1/frame_0006.png
+vips arrayjoin <DATA>/c/m11true/frames/video_0/frame_0007.png <DATA>/c/m11true/frames/video_0/frame_0006.png <DATA>/c/m11true/frames/video_0/frame_0005.png <DATA>/c/m11true/frames/video_0/frame_0004.png <DATA>/c/m11true/frames/video_0/frame_0003.png <DATA>/c/m11true/frames/video_0/frame_0002.png <DATA>/c/m11true/frames/video_0/frame_0001.png <DATA>/c/m11true/frames/vid_0000.png --across 7
+vips black <DATA>/c/m11true/frames/video_1/frame_0007.png 160 120
+vips arrayjoin <DATA>/c/m11true/frames/video_1/frame_0006.png <DATA>/c/m11true/frames/video_1/frame_0005.png <DATA>/c/m11true/frames/video_1/frame_0004.png <DATA>/c/m11true/frames/video_1/frame_0003.png <DATA>/c/m11true/frames/video_1/frame_0002.png <DATA>/c/m11true/frames/video_1/frame_0001.png <DATA>/c/m11true/frames/video_1/same_frame_buff.png --across 6
+vips join <DATA>/c/m11true/frames/video_1/frame_0007.png <DATA>/c/m11true/frames/video_1/same_frame_buff.png <DATA>/c/m11true/frames/vid_0001.png horizontal
+vips arrayjoin <DATA>/c/m11true/frames/vid_0000.png <DATA>/c/m11true/frames/vid_0001.png <DATA>/c/m11true/output/final.png --across 1
+vipsheader -f width <DATA>/c/m11true/output/final.png
+vipsheader -f height <DATA>/c/m11true/output/final.png
+vips dzsave <DATA>/c/m11true/output/final.png <DATA>/c/m11true/m11true
+--- files
+m11true.json 71acb5ffb11fdff0990f81a4adab6aed4e6870f7f05ff36b7cf1531876332751
+=== skipping 1true
+200 Content-Type="application/json"
+{"dzi_image":"/m21true/m21true.dzi","folder_name":"m21true","dzi_meta_data":2,"direction":1,"is_reverse":true,"pixel_by_unit_ratio":26.122448979591837,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":[],"full_structure_lengths":[],"frame_lengths":[7,7],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m21true/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m21true/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m21true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m21true/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m21true/frames/video_0/frame_0001.png
+ffmpeg -ss 0.690 -i <DATA>/c/m21true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_0/frame_0002.png
+ffmpeg -ss 1.370 -i <DATA>/c/m21true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_0/frame_0003.png
+ffmpeg -ss 2.060 -i <DATA>/c/m21true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_0/frame_0004.png
+ffmpeg -ss 2.740 -i <DATA>/c/m21true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_0/frame_0005.png
+ffmpeg -ss 3.430 -i <DATA>/c/m21true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_0/frame_0006.png
+ffmpeg -ss 4.120 -i <DATA>/c/m21true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_0/frame_0007.png
+ffmpeg -ss 4.800 -i <DATA>/c/m21true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_0/frame_0008.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m21true/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m21true/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m21true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m21true/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m21true/frames/video_1/frame_0001.png
+ffmpeg -ss 0.690 -i <DATA>/c/m21true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_1/frame_0002.png
+ffmpeg -ss 1.370 -i <DATA>/c/m21true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_1/frame_0003.png
+ffmpeg -ss 2.060 -i <DATA>/c/m21true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_1/frame_0004.png
+ffmpeg -ss 2.740 -i <DATA>/c/m21true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_1/frame_0005.png
+ffmpeg -ss 3.430 -i <DATA>/c/m21true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_1/frame_0006.png
+ffmpeg -ss 4.120 -i <DATA>/c/m21true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_1/frame_0007.png
+ffmpeg -ss 4.800 -i <DATA>/c/m21true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m21true/frames/video_1/frame_0008.png
+vips arrayjoin <DATA>/c/m21true/frames/video_0/frame_0008.png <DATA>/c/m21true/frames/video_0/frame_0007.png <DATA>/c/m21true/frames/video_0/frame_0006.png <DATA>/c/m21true/frames/video_0/frame_0005.png <DATA>/c/m21true/frames/video_0/frame_0004.png <DATA>/c/m21true/frames/video_0/frame_0003.png <DATA>/c/m21true/frames/video_0/frame_0002.png <DATA>/c/m21true/frames/video_0/frame_0001.png <DATA>/c/m21true/frames/vid_0000.png --across 8
+vips arrayjoin <DATA>/c/m21true/frames/video_1/frame_0008.png <DATA>/c/m21true/frames/video_1/frame_0007.png <DATA>/c/m21true/frames/video_1/frame_0006.png <DATA>/c/m21true/frames/video_1/frame_0005.png <DATA>/c/m21true/frames/video_1/frame_0004.png <DATA>/c/m21true/frames/video_1/frame_0003.png <DATA>/c/m21true/frames/video_1/frame_0002.png <DATA>/c/m21true/frames/video_1/frame_0001.png <DATA>/c/m21true/frames/vid_0001.png --across 8
+vips arrayjoin <DATA>/c/m21true/frames/vid_0000.png <DATA>/c/m21true/frames/vid_0001.png <DATA>/c/m21true/output/final.png --across 1
+vipsheader -f width <DATA>/c/m21true/output/final.png
+vipsheader -f height <DATA>/c/m21true/output/final.png
+vips dzsave <DATA>/c/m21true/output/final.png <DATA>/c/m21true/m21true
+--- files
+m21true.json 0030683d869d499f052fcd91475f6a12b13066260c01e7edeb6e3942f8f83691
+=== offsets 1true
+200 Content-Type="application/json"
+{"dzi_image":"/m31true/m31true.dzi","folder_name":"m31true","dzi_meta_data":3,"direction":1,"is_reverse":true,"pixel_by_unit_ratio":32,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["a.csv","b.csv","c.csv"],"full_structure_lengths":[],"frame_lengths":[6,6,6],"offset_values":[5,0,12],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m31true/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m31true/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m31true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m31true/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m31true/frames/video_0/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m31true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_0/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m31true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_0/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m31true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_0/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m31true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_0/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m31true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_0/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m31true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_0/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m31true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_0/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m31true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_0/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m31true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_0/partialFrame.png
+vipsheader -f width <DATA>/c/m31true/frames/video_0/partialFrame.png
+vipsheader -f height <DATA>/c/m31true/frames/video_0/partialFrame.png
+vips crop <DATA>/c/m31true/frames/video_0/partialFrame.png <DATA>/c/m31true/frames/video_0/partialFrame_cropped.png 0 0 26 120
+vips black <DATA>/c/m31true/frames/video_0/temp_blank.png 134 120
+vips join <DATA>/c/m31true/frames/video_0/temp_blank.png <DATA>/c/m31true/frames/video_0/partialFrame_cropped.png <DATA>/c/m31true/frames/video_0/frame_0010.png horizontal
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m31true/uploaded_videos/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m31true/uploaded_videos/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m31true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/m31true/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/m31true/frames/video_1/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m31true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_1/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m31true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_1/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m31true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_1/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m31true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_1/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m31true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_1/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m31true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_1/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m31true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_1/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m31true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_1/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m31true/uploaded_videos/v2.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_1/partialFrame.png
+vipsheader -f width <DATA>/c/m31true/frames/video_1/partialFrame.png
+vipsheader -f height <DATA>/c/m31true/frames/video_1/partialFrame.png
+vips crop <DATA>/c/m31true/frames/video_1/partialFrame.png <DATA>/c/m31true/frames/video_1/partialFrame_cropped.png 0 0 26 120
+vips black <DATA>/c/m31true/frames/video_1/temp_blank.png 134 120
+vips join <DATA>/c/m31true/frames/video_1/temp_blank.png <DATA>/c/m31true/frames/video_1/partialFrame_cropped.png <DATA>/c/m31true/frames/video_1/frame_0010.png horizontal
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m31true/uploaded_videos/v3.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m31true/uploaded_videos/v3.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m31true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_2/frame_0001.png
+vipsheader -f width <DATA>/c/m31true/frames/video_2/frame_0001.png
+vipsheader -f height <DATA>/c/m31true/frames/video_2/frame_0001.png
+ffmpeg -ss 0.600 -i <DATA>/c/m31true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_2/frame_0002.png
+ffmpeg -ss 1.200 -i <DATA>/c/m31true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_2/frame_0003.png
+ffmpeg -ss 1.800 -i <DATA>/c/m31true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_2/frame_0004.png
+ffmpeg -ss 2.400 -i <DATA>/c/m31true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_2/frame_0005.png
+ffmpeg -ss 3.000 -i <DATA>/c/m31true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_2/frame_0006.png
+ffmpeg -ss 3.600 -i <DATA>/c/m31true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_2/frame_0007.png
+ffmpeg -ss 4.200 -i <DATA>/c/m31true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_2/frame_0008.png
+ffmpeg -ss 4.800 -i <DATA>/c/m31true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_2/frame_0009.png
+ffmpeg -ss 4.900 -i <DATA>/c/m31true/uploaded_videos/v3.mp4 -frames:v 1 <DATA>/c/m31true/frames/video_2/partialFrame.png
+vipsheader -f width <DATA>/c/m31true/frames/video_2/partialFrame.png
+vipsheader -f height <DATA>/c/m31true/frames/video_2/partialFrame.png
+vips crop <DATA>/c/m31true/frames/video_2/partialFrame.png <DATA>/c/m31true/frames/video_2/partialFrame_cropped.png 0 0 26 120
+vips black <DATA>/c/m31true/frames/video_2/temp_blank.png 134 120
+vips join <DATA>/c/m31true/frames/video_2/temp_blank.png <DATA>/c/m31true/frames/video_2/partialFrame_cropped.png <DATA>/c/m31true/frames/video_2/frame_0010.png horizontal
+vips black <DATA>/c/m31true/frames/video_0/frame_0011.png 187 120
+vips arrayjoin <DATA>/c/m31true/frames/video_0/frame_0010.png <DATA>/c/m31true/frames/video_0/frame_0009.png <DATA>/c/m31true/frames/video_0/frame_0008.png <DATA>/c/m31true/frames/video_0/frame_0007.png <DATA>/c/m31true/frames/video_0/frame_0006.png <DATA>/c/m31true/frames/video_0/frame_0005.png <DATA>/c/m31true/frames/video_0/frame_0004.png <DATA>/c/m31true/frames/video_0/frame_0003.png <DATA>/c/m31true/frames/video_0/frame_0002.png <DATA>/c/m31true/frames/video_0/frame_0001.png <DATA>/c/m31true/frames/video_0/same_frame_buff.png --across 10
+vips join <DATA>/c/m31true/frames/video_0/frame_0011.png <DATA>/c/m31true/frames/video_0/same_frame_buff.png <DATA>/c/m31true/frames/video_0/after_frame_buff.png horizontal
+vips black <DATA>/c/m31true/frames/video_0/final_blank_frame_0011.png 133 120
+vips join <DATA>/c/m31true/frames/video_0/after_frame_buff.png <DATA>/c/m31true/frames/video_0/final_blank_frame_0011.png <DATA>/c/m31true/frames/vid_0000.png horizontal
+vips black <DATA>/c/m31true/frames/video_1/frame_0011.png 320 120
+vips arrayjoin <DATA>/c/m31true/frames/video_1/frame_0010.png <DATA>/c/m31true/frames/video_1/frame_0009.png <DATA>/c/m31true/frames/video_1/frame_0008.png <DATA>/c/m31true/frames/video_1/frame_0007.png <DATA>/c/m31true/frames/video_1/frame_0006.png <DATA>/c/m31true/frames/video_1/frame_0005.png <DATA>/c/m31true/frames/video_1/frame_0004.png <DATA>/c/m31true/frames/video_1/frame_0003.png <DATA>/c/m31true/frames/video_1/frame_0002.png <DATA>/c/m31true/frames/video_1/frame_0001.png <DATA>/c/m31true/frames/video_1/same_frame_buff.png --across 10
+vips join <DATA>/c/m31true/frames/video_1/frame_0011.png <DATA>/c/m31true/frames/video_1/same_frame_buff.png <DATA>/c/m31true/frames/vid_0001.png horizontal
+vips arrayjoin <DATA>/c/m31true/frames/video_2/frame_0010.png <DATA>/c/m31true/frames/video_2/frame_0009.png <DATA>/c/m31true/frames/video_2/frame_0008.png <DATA>/c/m31true/frames/video_2/frame_0007.png <DATA>/c/m31true/frames/video_2/frame_0006.png <DATA>/c/m31true/frames/video_2/frame_0005.png <DATA>/c/m31true/frames/video_2/frame_0004.png <DATA>/c/m31true/frames/video_2/frame_0003.png <DATA>/c/m31true/frames/video_2/frame_0002.png <DATA>/c/m31true/frames/video_2/frame_0001.png <DATA>/c/m31true/frames/video_2/after_frame_buff.png --across 10
+vips black <DATA>/c/m31true/frames/video_2/final_blank_frame_0011.png 320 120
+vips join <DATA>/c/m31true/frames/video_2/after_frame_buff.png <DATA>/c/m31true/frames/video_2/final_blank_frame_0011.png <DATA>/c/m31true/frames/vid_0002.png horizontal
+vips arrayjoin <DATA>/c/m31true/frames/vid_0000.png <DATA>/c/m31true/frames/vid_0001.png <DATA>/c/m31true/frames/vid_0002.png <DATA>/c/m31true/output/final.png --across 1
+vipsheader -f width <DATA>/c/m31true/output/final.png
+vipsheader -f height <DATA>/c/m31true/output/final.png
+vips dzsave <DATA>/c/m31true/output/final.png <DATA>/c/m31true/m31true
+--- files
+m31true.json 53b51fa90866342fdf462dc8d98e922b3c65bcabc2c1053456c9aeafbce3ab40
+uploaded_csvs/a.csv 5496f2d9464f8d0b3758c1c4093e6bcc3ac114b293bfa8809b5a65c67458a0b5
+uploaded_csvs/b.csv 98ac4f33a9c23676b6bf89aca10951f5d93ef8f468673e342d3ddadb84fd4b9b
+uploaded_csvs/c.csv ccb16cfa25780695f55b074c31795b8c515a10fd1b4e8cfe6815121a4e349194
+=== extracted 1true
+200 Content-Type="application/json"
+{"dzi_image":"/m41true/m41true.dzi","folder_name":"m41true","dzi_meta_data":4,"direction":1,"is_reverse":true,"pixel_by_unit_ratio":96,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["v1.csv"],"full_structure_lengths":[],"frame_lengths":[3],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160}]}
+--- commands
+extractCSV -af <DATA>/c/m41true/uploaded_videos
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/m41true/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/m41true/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/m41true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m41true/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/m41true/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/m41true/frames/video_0/frame_0001.png
+ffmpeg -ss 3.000 -i <DATA>/c/m41true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m41true/frames/video_0/frame_0002.png
+ffmpeg -ss 4.900 -i <DATA>/c/m41true/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/m41true/frames/video_0/partialFrame.png
+vipsheader -f width <DATA>/c/m41true/frames/video_0/partialFrame.png
+vipsheader -f height <DATA>/c/m41true/frames/video_0/partialFrame.png
+vips crop <DATA>/c/m41true/frames/video_0/partialFrame.png <DATA>/c/m41true/frames/video_0/partialFrame_cropped.png 0 0 101 120
+vips black <DATA>/c/m41true/frames/video_0/temp_blank.png 59 120
+vips join <DATA>/c/m41true/frames/video_0/temp_blank.png <DATA>/c/m41true/frames/video_0/partialFrame_cropped.png <DATA>/c/m41true/frames/video_0/frame_0003.png horizontal
+vips arrayjoin <DATA>/c/m41true/frames/video_0/frame_0003.png <DATA>/c/m41true/frames/video_0/frame_0002.png <DATA>/c/m41true/frames/video_0/frame_0001.png <DATA>/c/m41true/frames/vid_0000.png --across 3
+vips arrayjoin <DATA>/c/m41true/frames/vid_0000.png <DATA>/c/m41true/output/final.png --across 1
+vipsheader -f width <DATA>/c/m41true/output/final.png
+vipsheader -f height <DATA>/c/m41true/output/final.png
+vips dzsave <DATA>/c/m41true/output/final.png <DATA>/c/m41true/m41true
+--- files
+m41true.json 942c434646077ec7e2ccb451d1544d1fdf1a76ca21491e339c502e11e2cb4d05
+uploaded_csvs/v1.csv 92316a6754f85c1a6336573ec9c76b42e4ed8b9485c362c5ca956ba7cd43e531
+=== single video
+200 Content-Type="application/json"
+{"dzi_image":"/single/single.dzi","folder_name":"single","dzi_meta_data":0,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":14.4,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":["a.csv"],"full_structure_lengths":[],"frame_lengths":[10],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/single/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/single/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/single/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/single/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/single/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/single/frames/video_0/frame_0001.png
+ffmpeg -ss 1.000 -i <DATA>/c/single/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/single/frames/video_0/frame_0002.png
+ffmpeg -ss 2.000 -i <DATA>/c/single/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/single/frames/video_0/frame_0003.png
+ffmpeg -ss 3.000 -i <DATA>/c/single/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/single/frames/video_0/frame_0004.png
+ffmpeg -ss 4.000 -i <DATA>/c/single/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/single/frames/video_0/frame_0005.png
+ffmpeg -ss 4.900 -i <DATA>/c/single/uploaded_videos/v1.mp4 -frames:v 1 <DATA>/c/single/frames/video_0/partialFrame.png
+vipsheader -f width <DATA>/c/single/frames/video_0/partialFrame.png
+vipsheader -f height <DATA>/c/single/frames/video_0/partialFrame.png
+vips crop <DATA>/c/single/frames/video_0/partialFrame.png <DATA>/c/single/frames/video_0/partialFrame_cropped.png 0 0 160 108
+vips black <DATA>/c/single/frames/video_0/temp_blank.png 160 12
+vips join <DATA>/c/single/frames/video_0/temp_blank.png <DATA>/c/single/frames/video_0/partialFrame_cropped.png <DATA>/c/single/frames/video_0/frame_0006.png vertical
+vips arrayjoin <DATA>/c/single/frames/video_0/frame_0006.png <DATA>/c/single/frames/video_0/frame_0005.png <DATA>/c/single/frames/video_0/frame_0004.png <DATA>/c/single/frames/video_0/frame_0003.png <DATA>/c/single/frames/video_0/frame_0002.png <DATA>/c/single/frames/video_0/frame_0001.png <DATA>/c/single/frames/vid_0000.png --across 1
+vips arrayjoin <DATA>/c/single/frames/vid_0000.png <DATA>/c/single/output/final.png --across 1
+vipsheader -f width <DATA>/c/single/output/final.png
+vipsheader -f height <DATA>/c/single/output/final.png
+vips dzsave <DATA>/c/single/output/final.png <DATA>/c/single/single
+--- files
+single.json 9f6ce3d40f63a0926e6c4974964620236815c44572e6818f6a37f4ece084aec6
+uploaded_csvs/a.csv 5496f2d9464f8d0b3758c1c4093e6bcc3ac114b293bfa8809b5a65c67458a0b5
+=== debug
+200 Content-Type="application/json"
+{"dzi_image":"/debug/debug.dzi","folder_name":"debug","dzi_meta_data":0,"direction":0,"is_reverse":true,"pixel_by_unit_ratio":19.2,"height":120,"width":160,"row_val":0,"col_val":0,"csv_names":["a.csv"],"full_structure_lengths":[],"frame_lengths":[7],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/debug/debug/uploaded_videos/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/debug/debug/uploaded_videos/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/debug/debug/uploaded_videos/v1.mp4 -frames:v 1 -vf pad=iw+20:ih+20:10:10:black <DATA>/debug/debug/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/debug/debug/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/debug/debug/frames/video_0/frame_0001.png
+ffmpeg -ss 0.700 -i <DATA>/debug/debug/uploaded_videos/v1.mp4 -frames:v 1 -vf pad=iw+20:ih+20:10:10:black <DATA>/debug/debug/frames/video_0/frame_0002.png
+ffmpeg -ss 1.400 -i <DATA>/debug/debug/uploaded_videos/v1.mp4 -frames:v 1 -vf pad=iw+20:ih+20:10:10:black <DATA>/debug/debug/frames/video_0/frame_0003.png
+ffmpeg -ss 2.100 -i <DATA>/debug/debug/uploaded_videos/v1.mp4 -frames:v 1 -vf pad=iw+20:ih+20:10:10:black <DATA>/debug/debug/frames/video_0/frame_0004.png
+ffmpeg -ss 2.800 -i <DATA>/debug/debug/uploaded_videos/v1.mp4 -frames:v 1 -vf pad=iw+20:ih+20:10:10:black <DATA>/debug/debug/frames/video_0/frame_0005.png
+ffmpeg -ss 3.500 -i <DATA>/debug/debug/uploaded_videos/v1.mp4 -frames:v 1 -vf pad=iw+20:ih+20:10:10:black <DATA>/debug/debug/frames/video_0/frame_0006.png
+ffmpeg -ss 4.200 -i <DATA>/debug/debug/uploaded_videos/v1.mp4 -frames:v 1 -vf pad=iw+20:ih+20:10:10:black <DATA>/debug/debug/frames/video_0/frame_0007.png
+ffmpeg -ss 4.850 -i <DATA>/debug/debug/uploaded_videos/v1.mp4 -frames:v 1 -vf pad=iw+20:ih+20:10:10:black <DATA>/debug/debug/frames/video_0/frame_0008.png
+vips arrayjoin <DATA>/debug/debug/frames/video_0/frame_0001.png <DATA>/debug/debug/frames/video_0/frame_0002.png <DATA>/debug/debug/frames/video_0/frame_0003.png <DATA>/debug/debug/frames/video_0/frame_0004.png <DATA>/debug/debug/frames/video_0/frame_0005.png <DATA>/debug/debug/frames/video_0/frame_0006.png <DATA>/debug/debug/frames/video_0/frame_0007.png <DATA>/debug/debug/frames/video_0/frame_0008.png <DATA>/debug/debug/frames/vid_0000.png --across 1
+vips arrayjoin <DATA>/debug/debug/frames/vid_0000.png <DATA>/debug/debug/output/final.png --across 1
+vipsheader -f width <DATA>/debug/debug/output/final.png
+vipsheader -f height <DATA>/debug/debug/output/final.png
+vips dzsave <DATA>/debug/debug/output/final.png <DATA>/debug/debug/debug
+--- files
+debug.json 99fef63ecac849b61531932fd71b769cb8fcbfde20a558962ff3e4ec813f722b
+uploaded_csvs/a.csv 5496f2d9464f8d0b3758c1c4093e6bcc3ac114b293bfa8809b5a65c67458a0b5
+=== folder
+200 Content-Type="application/json"
+{"dzi_image":"/fold/fold.dzi","folder_name":"fold","dzi_meta_data":2,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":26.4,"height":120,"width":160,"row_val":1.100000023841858,"col_val":2.700000047683716,"csv_names":[],"full_structure_lengths":[],"frame_lengths":[5,5],"offset_values":[],"single_frame_info":[{"frame_height":120,"frame_width":160},{"frame_height":120,"frame_width":160}]}
+--- commands
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/src/v1.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/src/v1.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0001.png
+vipsheader -f width <DATA>/c/fold/frames/video_0/frame_0001.png
+vipsheader -f height <DATA>/c/fold/frames/video_0/frame_0001.png
+ffmpeg -ss 0.490 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0002.png
+ffmpeg -ss 0.980 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0003.png
+ffmpeg -ss 1.470 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0004.png
+ffmpeg -ss 1.960 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0005.png
+ffmpeg -ss 2.450 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0006.png
+ffmpeg -ss 2.940 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0007.png
+ffmpeg -ss 3.430 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0008.png
+ffmpeg -ss 3.920 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0009.png
+ffmpeg -ss 4.410 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0010.png
+ffmpeg -ss 4.850 -i <DATA>/c/src/v1.mp4 -frames:v 1 <DATA>/c/fold/frames/video_0/frame_0011.png
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <DATA>/c/src/v2.mp4
+ffprobe -v quiet -select_streams v:0 -show_entries stream=nb_frames -of json <DATA>/c/src/v2.mp4
+ffmpeg -ss 0.000 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0001.png
+vipsheader -f width <DATA>/c/fold/frames/video_1/frame_0001.png
+vipsheader -f height <DATA>/c/fold/frames/video_1/frame_0001.png
+ffmpeg -ss 0.490 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0002.png
+ffmpeg -ss 0.980 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0003.png
+ffmpeg -ss 1.470 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0004.png
+ffmpeg -ss 1.960 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0005.png
+ffmpeg -ss 2.450 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0006.png
+ffmpeg -ss 2.940 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0007.png
+ffmpeg -ss 3.430 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0008.png
+ffmpeg -ss 3.920 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0009.png
+ffmpeg -ss 4.410 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0010.png
+ffmpeg -ss 4.850 -i <DATA>/c/src/v2.mp4 -frames:v 1 <DATA>/c/fold/frames/video_1/frame_0011.png
+vips arrayjoin <DATA>/c/fold/frames/video_0/frame_0011.png <DATA>/c/fold/frames/video_0/frame_0010.png <DATA>/c/fold/frames/video_0/frame_0009.png <DATA>/c/fold/frames/video_0/frame_0008.png <DATA>/c/fold/frames/video_0/frame_0007.png <DATA>/c/fold/frames/video_0/frame_0006.png <DATA>/c/fold/frames/video_0/frame_0005.png <DATA>/c/fold/frames/video_0/frame_0004.png <DATA>/c/fold/frames/video_0/frame_0003.png <DATA>/c/fold/frames/video_0/frame_0002.png <DATA>/c/fold/frames/video_0/frame_0001.png <DATA>/c/fold/frames/vid_0000.png --across 1
+vips arrayjoin <DATA>/c/fold/frames/video_1/frame_0011.png <DATA>/c/fold/frames/video_1/frame_0010.png <DATA>/c/fold/frames/video_1/frame_0009.png <DATA>/c/fold/frames/video_1/frame_0008.png <DATA>/c/fold/frames/video_1/frame_0007.png <DATA>/c/fold/frames/video_1/frame_0006.png <DATA>/c/fold/frames/video_1/frame_0005.png <DATA>/c/fold/frames/video_1/frame_0004.png <DATA>/c/fold/frames/video_1/frame_0003.png <DATA>/c/fold/frames/video_1/frame_0002.png <DATA>/c/fold/frames/video_1/frame_0001.png <DATA>/c/fold/frames/vid_0001.png --across 1
+vips arrayjoin <DATA>/c/fold/frames/vid_0000.png <DATA>/c/fold/frames/vid_0001.png <DATA>/c/fold/output/final.png --across 2
+vipsheader -f width <DATA>/c/fold/output/final.png
+vipsheader -f height <DATA>/c/fold/output/final.png
+vips dzsave <DATA>/c/fold/output/final.png <DATA>/c/fold/fold
+--- files
+fold.json 61c26b8c9ba144d096f88da35ab77d0106931713b4635521cfd440ce3b9d9695
+=== folder missing source
+400 Content-Type="text/plain; charset=utf-8"
+Failed to load videos from folder: source_folder is required
+
+--- commands
+
+=== folder empty
+400 Content-Type="text/plain; charset=utf-8"
+Failed to load videos from folder: no video files found in folder <DATA>/c/empty
+
+--- commands
+
+=== folder bad reverse
+400 Content-Type="text/plain; charset=utf-8"
+Failed to load videos from folder: strconv.ParseBool: parsing "maybe": invalid syntax
+
+--- commands
+
+=== folder not multipart
+400 Content-Type="text/plain; charset=utf-8"
+Failed to parse multipart form
+
+--- commands
+
+=== not multipart
+500 Content-Type="text/plain; charset=utf-8"
+Failed to parse dzi meta values
+
+--- commands
+
+=== missing name
+500 Content-Type="text/plain; charset=utf-8"
+Failed to parse dzi meta values
+
+--- commands
+
+=== bad row
+500 Content-Type="text/plain; charset=utf-8"
+Failed to parse dzi meta values
+
+--- commands
+
+=== bad mode
+500 Content-Type="text/plain; charset=utf-8"
+Failed to fetch dziMetaData
+
+--- commands
+
+=== mode out of range
+400 Content-Type="text/plain; charset=utf-8"
+Invalid value for dziMetaData
+
+--- commands
+
+=== bad direction
+500 Content-Type="text/plain; charset=utf-8"
+Failed to fetch direction
+
+--- commands
+
+=== bad length
+500 Content-Type="text/plain; charset=utf-8"
+Failed to fetch frame lengths
+
+--- commands
+
+=== bad length key
+500 Content-Type="text/plain; charset=utf-8"
+Failed to fetch frame lengths
+
+--- commands
+
+=== bad reverse
+500 Content-Type="text/plain; charset=utf-8"
+Failed to fetch is reverse
+
+--- commands
+
+=== bad structure
+500 Content-Type="text/plain; charset=utf-8"
+Failed to fetch full structure lengths
+
+--- commands
+
+=== bad skipping
+500 Content-Type="text/plain; charset=utf-8"
+Failed to fetch frame skipping numbers
+
+--- commands
+
+=== bad offset
+500 Content-Type="text/plain; charset=utf-8"
+Failed to fetch offset lengths
+
+--- commands
+
+=== bad csv key
+500 Content-Type="text/plain; charset=utf-8"
+Failed to save uploaded csvs
+
+--- commands
+
+=== bad video key
+500 Content-Type="text/plain; charset=utf-8"
+Failed to save uploaded videos
+
+--- commands
+

@@ -1,0 +1,30 @@
+# Optional: run the backend in Docker.
+#
+#   docker compose up --build
+#
+# Data lives in the dzi-data volume. The frontend is served from
+# FRONTEND_BUILD (default ./build), for example
+#
+#   FRONTEND_BUILD=../frontend/build docker compose up --build
+#
+# The DTG3 live stream writes its HLS files under that folder, so it is
+# mounted read-write.
+services:
+  backend:
+    build: .
+    ports:
+      - "${APP_PORT:-8081}:8081"
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      RTSP_URL: ${RTSP_URL:-}
+      SAVE_VIDEOS: ${SAVE_VIDEOS:-false}
+    volumes:
+      - dzi-data:/data
+      - ${FRONTEND_BUILD:-./build}:/app/build
+      # Stream URLs come from config.json. Its data_path is ignored here:
+      # DATA_PATH=/data from the image wins.
+      # - ./config.json:/app/config.json:ro
+    restart: unless-stopped
+
+volumes:
+  dzi-data:

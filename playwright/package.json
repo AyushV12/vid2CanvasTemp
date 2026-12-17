@@ -1,0 +1,17 @@
+{
+  "name": "vid2canvas-browser-tests",
+  "version": "0.1.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "generate": "node scripts/catalog.js",
+    "validate": "node scripts/catalog.js --check",
+    "test": "playwright test --project=static",
+    "test:workflows": "playwright test --project=workflows",
+    "test:media": "playwright test --project=media",
+    "test:all": "playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": { "@playwright/test": "1.62.1" }
+}

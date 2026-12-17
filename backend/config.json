@@ -1,0 +1,23 @@
+{
+  "data_path": "C:\\Users\\Ayush\\Downloads\\tempDZI",
+  "port": 8081,
+  "stream_url": "https://01traindata.s3.us-east-2.amazonaws.com/10secTape.mp4",
+  "save_videos": true,
+  "stream_url_hls":"http://18.191.228.167:8092/hls/stream.m3u8",
+  "stream_url_hls_rta":"http://18.191.228.167:8092/hls/stream.m3u8",
+  "stream_url_hls_rta1":"http://18.191.228.167:8092/hls/stream.m3u8",
+  "stream_url_hls_rta2":"http://18.191.228.167:8092/hls/stream.m3u8",
+  "stream_url_hls_rta3":"http://18.191.228.167:8092/hls/stream.m3u8",
+  "stream_url_hls_rta4":"http://localhost:8081/static/hls_output/stream.m3u8",
+  "stream_url_hls_temp1":"http://localhost:8081/static/tempS3Hls/stream.m3u8",
+  "stream_url_s3_rta1":"https://01traindata.s3.us-east-2.amazonaws.com/2022_09_26_BallastTank_Insp_Competition/Cell+5+-+Photogrammetry/output.mp4",
+  "stream_url_s3_rta2":"https://01traindata.s3.us-east-2.amazonaws.com/2022_09_26_BallastTank_Insp_Competition/Cell+5+-+Photogrammetry/output.mp4",
+  "stream_url_s3_rta3":"https://01traindata.s3.us-east-2.amazonaws.com/2022_09_26_BallastTank_Insp_Competition/Cell+5+-+Photogrammetry/output.mp4",
+  "stream_url_s3_rta4":"https://01traindata.s3.us-east-2.amazonaws.com/2022_09_26_BallastTank_Insp_Competition/Cell+5+-+Photogrammetry/output.mp4",
+  "rtsp_url": "rtsp://<IP>/dt",
+  "stream_url_ballast": "https://01traindata.s3.us-east-2.amazonaws.com/ballast.mp4",
+  "stream_url_outland": "https://01traindata.s3.us-east-2.amazonaws.com/outland_demo.mp4",
+  "stream_url_cal1": "https://01traindata.s3.us-east-2.amazonaws.com/10secTape.mp4",
+  "stream_url_cal2": "https://01traindata.s3.us-east-2.amazonaws.com/20secTape.mp4",
+  "rf_detr":"C:\\Users\\Ayush\\Downloads\\vid2C\\vid2canvas\\backend"  
+}

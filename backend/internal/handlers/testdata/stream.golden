@@ -1,0 +1,66 @@
+=== /dzis/testStream?type=s3 range=""
+200 Content-Type="video/mp4" Content-Length="23" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="max-age=60" Access-Control-Allow-Origin="*"
+content of /default.mp4
+=== /dzis/testStream?type=s3 range="bytes=3-9"
+206 Content-Type="video/mp4" Content-Length="7" Content-Range="bytes 3-9/23" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="max-age=60" Access-Control-Allow-Origin="*"
+tent of
+=== /dzis/testStream?type=s3&key=ballast range=""
+200 Content-Type="video/mp4" Content-Length="23" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="max-age=60" Access-Control-Allow-Origin="*"
+content of /ballast.mp4
+=== /dzis/testStream?type=s3&key=outland range=""
+200 Content-Type="video/mp4" Content-Length="23" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="max-age=60" Access-Control-Allow-Origin="*"
+content of /outland.mp4
+=== /dzis/testStream?type=s3&key=cal1 range=""
+404 Content-Type="text/plain; charset=utf-8"
+Failed to fetch upstream stream
+
+=== /dzis/testStream?type=s3&key=cal2 range=""
+502 Content-Type="text/plain; charset=utf-8"
+Get "": unsupported protocol scheme ""
+
+=== /dzis/testStream?derived=true&type=s3&key=1 range=""
+200 Content-Type="video/mp4" Content-Length="20" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="max-age=60" Access-Control-Allow-Origin="*"
+content of /rta1.mp4
+=== /dzis/testStream?derived=true&type=s3&key=4 range=""
+200 Content-Type="video/mp4" Content-Length="20" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="max-age=60" Access-Control-Allow-Origin="*"
+content of /rta4.mp4
+=== /dzis/testStream?type=s3&key=other range=""
+200 Content-Type="video/mp4" Content-Length="23" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="max-age=60" Access-Control-Allow-Origin="*"
+content of /ballast.mp4
+=== /dzis/testStream/hls/?type=s3 range=""
+200 Content-Type="video/mp4" Content-Length="23" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="max-age=60" Access-Control-Allow-Origin="*"
+content of /default.mp4
+=== /dzis/testStream/hls/?type=hls range=""
+200 Content-Type="application/vnd.apple.mpegurl" Content-Length="27" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="no-cache, no-store, must-revalidate" Access-Control-Allow-Origin="*"
+content of /hls/stream.m3u8
+=== /dzis/testStream/hls/?type=hls&derived=true range=""
+200 Content-Type="application/vnd.apple.mpegurl" Content-Length="27" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="no-cache, no-store, must-revalidate" Access-Control-Allow-Origin="*"
+content of /rta/stream.m3u8
+=== /dzis/testStream/hls/?type=hls&derived=true&rtaStreamKey=2 range=""
+200 Content-Type="application/vnd.apple.mpegurl" Content-Length="23" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="no-cache, no-store, must-revalidate" Access-Control-Allow-Origin="*"
+content of /rta2/s.m3u8
+=== /dzis/testStream/hls/?type=hls&derived=true&rtaStreamKey=9 range=""
+200 Content-Type="application/vnd.apple.mpegurl" Content-Length="27" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="no-cache, no-store, must-revalidate" Access-Control-Allow-Origin="*"
+content of /rta/stream.m3u8
+=== /dzis/testStream/hls/stream-800.ts range=""
+200 Content-Type="text/vnd.trolltech.linguist; charset=utf-8" Content-Length="29" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="max-age=60" Access-Control-Allow-Origin="*"
+content of /hls/stream-800.ts
+=== /dzis/testStream/hls/sub/seg.ts range="bytes=0-4"
+206 Content-Type="text/vnd.trolltech.linguist; charset=utf-8" Content-Length="5" Content-Range="bytes 0-4/26" Accept-Ranges="bytes" Last-Modified="Tue, 02 Jan 2024 03:04:05 GMT" ETag="\"v1\"" Cache-Control="max-age=60" Access-Control-Allow-Origin="*"
+conte
+=== /dzis/testStream/hls/missing.ts range=""
+404 Content-Type="text/plain; charset=utf-8"
+Failed to fetch upstream stream
+
+=== /dzis/testStream/hls/ range=""
+400 Content-Type="text/plain; charset=utf-8"
+Missing HLS resource
+
+=== /dzis/testStream?type=hls range=""
+400 Content-Type="text/plain; charset=utf-8"
+Invalid stream request
+
+=== /dzis/testStream range=""
+400 Content-Type="text/plain; charset=utf-8"
+Invalid stream request
+

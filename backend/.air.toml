@@ -1,0 +1,19 @@
+# Hot reload for the refactored server: run `air` in backend/.
+root = "."
+tmp_dir = "tmp"
+
+[build]
+cmd = "go build -o ./tmp/server.exe ./cmd/server"
+bin = "tmp/server.exe"
+include_ext = ["go"]
+exclude_dir = ["tmp", "build", "CSVdist", "ffmpeg", "libvips", "boilerplate-go", "tools/baseline/results"]
+delay = 1000
+stop_on_error = true
+send_interrupt = true
+kill_delay = 500
+
+[log]
+time = true
+
+[misc]
+clean_on_exit = true

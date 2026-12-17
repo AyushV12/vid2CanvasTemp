@@ -1,0 +1,10 @@
+# refactor baseline outputs
+tools/baseline/results/
+baseline.exe
+tmp/
+.env
+.env.local
+
+# build output
+vid2canvas.exe
+vid2canvas

@@ -1,0 +1,6 @@
+Frontend changes
+
+1. DTG3/RTSp video /stream mode; manual DTG3 and automatic DTG3-to-HLS.
+2. Manual naming mode for Bent plus Row.
+3. Power button rerender of the DZI list.
+4. Test stream types with the new URL.

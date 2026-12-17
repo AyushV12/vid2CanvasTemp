@@ -1,0 +1,70 @@
+#y-ruler {
+    position: absolute;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+.ruler-tick-major {
+    position: absolute;
+    left: 0;
+    width: 16px;
+    height: 2px;
+    background: black;
+}
+
+.ruler-tick-medium {
+    position: absolute;
+    left: 0;
+    width: 10px;
+    height: 2px;
+    background: black;
+}
+
+.ruler-tick-minor {
+    position: absolute;
+    left: 0;
+    width: 5px;
+    height: 1px;
+    background: black;
+}
+
+.ruler-label {
+    position: absolute;
+    left: 20px;
+    transform: translateY(-50%);
+    white-space: nowrap;
+}
+
+.x-ruler-row {
+    position: absolute;
+    height: 24px;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+.ruler-tick-major-x {
+    position: absolute;
+    width: 2px;
+    height: 16px;
+    background: black;
+}
+
+.ruler-tick-medium-x {
+    position: absolute;
+    width: 2px;
+    height: 10px;
+    background: black;
+}
+
+.ruler-tick-minor-x {
+    position: absolute;
+    width: 1px;
+    height: 5px;
+    background: black;
+}
+
+.ruler-label-x {
+    position: absolute;
+    transform: translateX(-50%);
+    top: 16px;
+}

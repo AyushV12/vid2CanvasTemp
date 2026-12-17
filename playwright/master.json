@@ -1,0 +1,496 @@
+{
+  "version": 1,
+  "app": {
+    "localApiOrigin": "http://localhost:8081",
+    "configSource": {
+      "file": "frontend/src/common.js",
+      "anchor": "export const API_ADDRESS = window.location.href.includes"
+    },
+    "router": "backend/internal/router/router.go"
+  },
+  "definitions": {
+    "navigation": {
+      "file": "frontend/src/App.js",
+      "anchor": "const [screenAddress",
+      "meaning": "Home, Campaign, AddNewDzi and Viewer are React screen states. The scanner is also embedded inside Campaign and Add."
+    },
+    "campaign": {
+      "file": "backend/internal/models/models.go",
+      "anchor": "type Campaign struct",
+      "meaning": "An inspection folder with a name and a list of DZIs. An empty campaign has dzis: null."
+    },
+    "emptyList": {
+      "file": "backend/internal/handlers/testdata/campaigns.golden",
+      "anchor": "=== list empty",
+      "meaning": "The campaign list endpoint returns JSON null when the data directory is empty."
+    },
+    "dzi": {
+      "file": "backend/internal/models/models.go",
+      "anchor": "type Dzi struct",
+      "meaning": "A named Deep Zoom image with dzi_info metadata."
+    },
+    "dziInfo": {
+      "file": "backend/internal/models/models.go",
+      "anchor": "type DziInfo struct",
+      "meaning": "Describes the DZI path, dimensions, position, direction, frame lengths and scale."
+    },
+    "metadataModes": {
+      "file": "frontend/src/components/Add.js",
+      "anchor": "const DZI_META_DATA_ARRAY",
+      "meaning": "Mode 0 Csv, 1 Full Length, 2 Frame Skipping, 3 Single Csv, 4 Extract Csv."
+    },
+    "inputModes": {
+      "file": "frontend/src/components/Add.js",
+      "anchor": "const recordMode =",
+      "meaning": "Folder, browser recording and file uploads select different DZI creation paths."
+    },
+    "streamKeys": {
+      "file": "backend/internal/services/stream.go",
+      "anchor": "var s3StreamKeys",
+      "meaning": "Test streams map to ballast, outland, cal1 and cal2. Numeric keys 1–4 select derived RTA feeds."
+    },
+    "recording": {
+      "file": "frontend/src/components/BridgePylonScanner.js",
+      "anchor": "const startRecording =",
+      "meaning": "A capture uses one MediaRecorder per active stream. Camera uses one video track."
+    },
+    "annotation": {
+      "file": "frontend/src/components/Annotation.js",
+      "anchor": "const downloadAnnotations =",
+      "meaning": "Drawing, labels and comments live in Annotorious. Export and import transfer the annotation array as JSON."
+    }
+  },
+  "pages": {
+    "home": {
+      "file": "frontend/src/components/Home.js",
+      "entries": [{"file":"frontend/src/App.js","anchor":"<Home"}],
+      "elements": {
+        "brand": {"role":"heading","name":"Vid2Canvas"},
+        "heading": {"role":"heading","name":"DZI Campaigns"},
+        "table": {"role":"table","name":"DZI Campaigns","anchor":"<Table aria-labelledby=\"campaigns-heading\">"},
+        "select": {"label":"Select campaign {campaign}","anchor":"Select campaign ${campaign.name}"},
+        "add": {"role":"button","name":"Add New Campaign"},
+        "edit": {"role":"button","name":"Edit Campaign"},
+        "delete": {"role":"button","name":"Delete Campaign"},
+        "list": {"role":"button","name":"List DZIs"},
+        "view": {"role":"button","name":"View DZIs"},
+        "import": {"role":"button","name":"Import Campaign"},
+        "export": {"role":"button","name":"Export Campaign"},
+        "debug": {"role":"button","name":"Debug DZI"},
+        "name": {"role":"textbox","name":"Name","anchor":"label=\"Name\""},
+        "submit": {"role":"button","name":"Submit"},
+        "createTitle": {"role":"heading","name":"Create DZI","anchor":"{editCampaignMode ? \"Edit\" : \"Create\"} DZI"},
+        "editTitle": {"role":"heading","name":"Edit DZI","anchor":"{editCampaignMode ? \"Edit\" : \"Create\"} DZI"}
+      },
+      "functions": {
+        "load": {
+          "anchor": "const fetchCampaigns =",
+          "result": "Render the campaign names returned by the list endpoint. The startup CSV probe only logs its result.",
+          "elements": ["table"],
+          "endpoints": ["campaignList","csvProbe"],
+          "file": "frontend/src/App.js"
+        },
+        "select": {"anchor":"const handleSelect =","result":"Select one campaign or deselect the current row.","elements":["select"],"endpoints":[]},
+        "add": {"anchor":"const handleAddEditModalOpen =","result":"Open the campaign name form in create mode.","elements":["add","createTitle"],"endpoints":[]},
+        "name": {
+          "anchor": "const handleOnChangeNewCampaignName =",
+          "result": "Remove whitespace and path separators as the user enters the name.",
+          "elements": ["name"],
+          "endpoints": []
+        },
+        "cancel": {"anchor":"const handleAddEditModalClose =","result":"Dismiss the name form and clear the draft.","elements":["createTitle"],"endpoints":[]},
+        "create": {
+          "anchor": "const handleAddEditCampaign =",
+          "result": "Submit campaign_name and refresh the list after a successful create.",
+          "elements": ["submit"],
+          "endpoints": ["campaignCreate","campaignList"]
+        },
+        "edit": {"anchor":"handleAddEditModalOpen(true)","result":"Open the form with the selected campaign name.","elements":["edit","editTitle"],"endpoints":[]},
+        "rename": {"anchor":"const handleAddEditCampaign =","result":"Submit both names and refresh the list.","elements":["submit"],"endpoints":["campaignEdit","campaignList"]},
+        "delete": {
+          "anchor": "const handleDeleteCampaign =",
+          "result": "Delete the selected campaign, clear the selection and refresh the list.",
+          "elements": ["delete"],
+          "endpoints": ["campaignDelete","campaignList"]
+        },
+        "list": {"anchor":"setScreenAddress(CAMPAIGN_ADDRESS)","result":"Open the selected campaign’s DZI list.","elements":["list"],"endpoints":[]},
+        "view": {"anchor":"setScreenAddress(VIEWER_ADDRESS)","result":"Open the viewer for the campaign tiles.","elements":["view"],"endpoints":[]},
+        "import": {"anchor":"const handleFileChange =","result":"Import a campaign ZIP and refresh the list.","elements":["import"],"endpoints":["campaignImport","campaignList"]},
+        "export": {"anchor":"const handleCampaignExport =","result":"Download the selected campaign as a ZIP.","elements":["export"],"endpoints":["campaignExport"]},
+        "debug": {"anchor":"setDebugMode(true)","result":"Open Add New DZI in debug mode.","elements":["debug"],"endpoints":[]}
+      }
+    },
+    "campaign": {
+      "file": "frontend/src/components/Campaign.js",
+      "entries": [{"file":"frontend/src/App.js","anchor":"<Campaign"}],
+      "elements": {
+        "heading": {"role":"heading","name":"DZIs","anchor":"DZIs"},
+        "add": {"role":"button","name":"Add New DZI"},
+        "edit": {"role":"button","name":"Edit DZI"},
+        "delete": {"role":"button","name":"Delete DZI"},
+        "view": {"role":"button","name":"View DZI"},
+        "import": {"role":"button","name":"Import DZI"},
+        "export": {"role":"button","name":"Export DZI"},
+        "scanner": {"role":"button","name":"Launch Scanner"},
+        "info": {"role":"button","name":"Show Info"},
+        "infoTitle": {"role":"heading","name":"DZI Info"},
+        "name": {"role":"textbox","name":"Name","anchor":"label=\"Name\""},
+        "custom": {"label":"Custom Mode","anchor":"Custom Mode"},
+        "submit": {"role":"button","name":"Submit"}
+      },
+      "functions": {
+        "select": {"anchor":"const handleSelect =","result":"Select a DZI and show its stored position and name.","elements":[],"endpoints":[]},
+        "info": {"anchor":"const handleCsvInfoModalOpen =","result":"Show the selected DZI metadata.","elements":["info","infoTitle"],"endpoints":[]},
+        "add": {"anchor":"handleAddEditDziModalOpen(false)","result":"Open the position and name form.","elements":["add","name"],"endpoints":[]},
+        "next": {"anchor":"setScreenAddress(ADD_NEW_DZI_ADDRESS)","result":"Continue to the DZI input screen.","elements":["submit"],"endpoints":[]},
+        "edit": {"anchor":"const handleAddEditDzi =","result":"Submit the new DZI name and coordinates in edit mode.","elements":["edit","submit"],"endpoints":["dziEdit"]},
+        "delete": {"anchor":"const handleDeleteDzi =","result":"Delete the selected DZI.","elements":["delete"],"endpoints":["dziDelete"]},
+        "view": {"anchor":"setScreenAddress(VIEWER_ADDRESS)","result":"Open the viewer with the selected DZI.","elements":["view"],"endpoints":[]},
+        "scanner": {"anchor":"const handleLaunchScanner =","result":"Open the full-screen scanner in campaign mode.","elements":["scanner"],"endpoints":[]},
+        "import": {"anchor":"const handleFileChange =","result":"Import a DZI ZIP into the selected campaign.","elements":["import"],"endpoints":["dziImport"]},
+        "export": {"anchor":"const handleDziExport =","result":"Export the selected DZI as a ZIP.","elements":["export"],"endpoints":["dziExport"]},
+        "csv": {"anchor":"const handleDownloadCsv =","result":"Download a named CSV from the selected DZI.","elements":[],"endpoints":["dziCsv"]}
+      }
+    },
+    "add": {
+      "file": "frontend/src/components/Add.js",
+      "entries": [{"file":"frontend/src/App.js","anchor":"<Add"}],
+      "elements": {
+        "heading": {"role":"heading","name":"Add New DZI"},
+        "inputs": {"role":"combobox","name":"Number of Video Streams","anchor":"labelId=\"video-streams-label\""},
+        "direction": {"role":"combobox","name":"Video Direction","anchor":"label=\"Video Direction\""},
+        "meta": {"role":"combobox","name":"Dzi Meta Data","anchor":"label=\"Dzi Meta Data\""},
+        "folder": {"label":"Folder Path","anchor":"Folder Path"},
+        "recordFolder": {"label":"Recording Folder","anchor":"Recording Folder"},
+        "skip": {"label":"Frame Skip Count","anchor":"Frame Skip Count"},
+        "fromFolder": {"role":"button","name":"Create DZI from Folder"},
+        "submit": {"role":"button","name":"Submit"}
+      },
+      "functions": {
+        "choose": {
+          "anchor": "setVideoStreams(selectedValue)",
+          "result": "Select Folder (-1), Record (0), or one to eight upload streams and reset dependent inputs.",
+          "elements": ["inputs"],
+          "endpoints": []
+        },
+        "upload": {"anchor":"const handleSubmit =","result":"Submit the indexed videos and metadata for the selected mode.","elements":["submit"],"endpoints":["dziCreate"]},
+        "folder": {"anchor":"const handleSubmitFolder =","result":"Submit the folder path and frame-skipping parameters.","elements":["fromFolder"],"endpoints":["dziFromFolder"]},
+        "stitch": {"anchor":"const handleRecordStitch =","result":"Submit recorded videos to create a DZI in record mode.","elements":[],"endpoints":["dziCreate"]}
+      }
+    },
+    "scanner": {
+      "file": "frontend/src/components/BridgePylonScanner.js",
+      "entries": [{"file":"frontend/src/components/Campaign.js","anchor":"<BridgePylonScanner"},{"file":"frontend/src/components/Add.js","anchor":"<BridgePylonRecorder"}],
+      "elements": {
+        "heading": {"role":"heading","name":"BRIDGE/PIER PILE SCANNER"},
+        "source": {"label":"Stream source","anchor":"Stream source"},
+        "count": {"label":"Number of streams","anchor":"Number of streams"},
+        "type": {"label":"Stream Type","anchor":"htmlFor=\"scanner-stream-type\""},
+        "rta": {"label":"Derived RTA Stream","anchor":"htmlFor=\"scanner-rta-type\""},
+        "showLive": {"label":"Show Live Stream","anchor":"Show Live Stream"},
+        "start": {"role":"button","name":"START STREAM","anchor":": \"START STREAM\""},
+        "stop": {"role":"button","name":"STOP STREAM","anchor":"? \"STOP STREAM\""},
+        "record": {"role":"button","name":"RECORD","anchor":"label=\"RECORD\""},
+        "stopRecord": {"role":"button","name":"STOP RECORDING","anchor":"label=\"STOP RECORDING\""},
+        "mosaic": {"role":"button","name":"+ Create Mosaic","anchor":"label=\"Create Mosaic\""},
+        "reset": {"role":"button","name":"CLEAR (RESET)"},
+        "single": {"label":"Single Video","anchor":"Single Video"},
+        "reverse": {"label":"Reverse","anchor":"Reverse"},
+        "videos": {"css":"video","anchor":"<video"},
+        "mosaicView": {"text":"STITCHED MOSAIC VIEW"}
+      },
+      "functions": {
+        "configure": {
+          "anchor": "const [streamSource, setStreamSource]",
+          "result": "Choose a source and, for Multi Stream, the number of feeds and type.",
+          "elements": ["source","count","type","rta"],
+          "endpoints": []
+        },
+        "start": {
+          "anchor": "const startStreaming =",
+          "result": "Start the selected source. Camera requests a video track; multi and RTA load the selected media endpoints.",
+          "elements": ["start","videos"],
+          "endpoints": ["stream","hls"]
+        },
+        "record": {
+          "anchor": "const startRecording =",
+          "result": "Record active media using MediaRecorder. Record before starting a stream shows a prompt.",
+          "elements": ["record","stopRecord"],
+          "endpoints": []
+        },
+        "stopRecord": {
+          "anchor": "const stopRecording =",
+          "result": "Stop the recorders; their completion callbacks download recordings and update the campaign count.",
+          "elements": ["stopRecord"],
+          "endpoints": []
+        },
+        "stop": {
+          "anchor": "const stopStreaming =",
+          "result": "Stop active media tracks, clear the video sources and return the Start Stream control.",
+          "elements": ["stop","start"],
+          "endpoints": ["hls"]
+        },
+        "mosaic": {
+          "anchor": "const stitchRecording =",
+          "result": "Submit recorded files to create a DZI; the scanner reads dzi_image from the response.",
+          "elements": ["mosaic","mosaicView"],
+          "endpoints": ["dziCreate"]
+        },
+        "reset": {"anchor":"const clearAll =","result":"Clear recordings, restore video view and reset single-video selections.","elements":["reset"],"endpoints":[]},
+        "dtg3": {"anchor":"const startDTG3Stream =","result":"Request the HLS URL from the DTG3 start endpoint.","elements":[],"endpoints":["stream"]}
+      }
+    },
+    "viewer": {
+      "file": "frontend/src/components/Annotation.js",
+      "entries": [{"file":"frontend/src/App.js","anchor":"<Annotation"},{"file":"frontend/src/components/BridgePylonScanner.js","anchor":"<Annotation"}],
+      "elements": {
+        "drawOn": {"role":"button","name":"Enable Drawing Mode"},
+        "drawOff": {"role":"button","name":"Disable Drawing Mode"},
+        "download": {"role":"button","name":"Download Annotation"},
+        "upload": {"label":"Upload Annotation","anchor":"Upload Annotation"},
+        "hideScales": {"role":"button","name":"Hide Scales"},
+        "showScales": {"role":"button","name":"Show Scales"},
+        "zoom": {"role":"slider","name":"Zoom Slider"},
+        "x": {"role":"slider","name":"X Slider"},
+        "y": {"role":"slider","name":"Y Slider"},
+        "back": {"role":"button","name":"Back","anchor":"Back"}
+      },
+      "functions": {
+        "tiles": {"anchor":"const tileSourcesArray =","result":"Open the campaign’s DZI descriptors in OpenSeadragon.","elements":[],"endpoints":["tiles"]},
+        "draw": {"anchor":"const toggleDrawingMode =","result":"Toggle Annotorious drawing mode.","elements":["drawOn","drawOff"],"endpoints":[]},
+        "export": {"anchor":"const downloadAnnotations =","result":"Download the in-memory annotations as data.json.","elements":["download"],"endpoints":[]},
+        "import": {"anchor":"const uploadJsonFile =","result":"Parse the supplied JSON and load the annotations into the viewer.","elements":["upload"],"endpoints":[]},
+        "scales": {"anchor":"const toggleScales =","result":"Toggle the scale overlays.","elements":["showScales","hideScales"],"endpoints":[]},
+        "zoom": {"anchor":"const handleZoomSliderChange =","result":"Update the viewer zoom.","elements":["zoom"],"endpoints":[]}
+      }
+    }
+  },
+  "endpoints": {
+    "campaignList": {
+      "method": "GET",
+      "path": "/campaigns/getAll",
+      "input": [],
+      "success": "JSON null when empty, otherwise an array of campaigns"
+    },
+    "csvProbe": {
+      "method": "GET",
+      "path": "/check-extractCSV",
+      "input": ["optional query path"],
+      "success": "JSON string"
+    },
+    "tools": {
+      "method": "GET",
+      "path": "/check-tools",
+      "input": [],
+      "success": "Tool version results"
+    },
+    "health": {
+      "method": "GET",
+      "path": "/health",
+      "input": [],
+      "success": "JSON object with status ok"
+    },
+    "campaignCreate": {
+      "method": "POST",
+      "path": "/campaigns/create",
+      "input": ["campaign_name"],
+      "success": "JSON success string"
+    },
+    "campaignEdit": {
+      "method": "POST",
+      "path": "/campaigns/edit",
+      "input": ["campaign_name","new_campaign_name"],
+      "success": "JSON success string"
+    },
+    "campaignDelete": {
+      "method": "POST",
+      "path": "/campaigns/delete",
+      "input": ["campaign_name"],
+      "success": "JSON success string"
+    },
+    "campaignImport": {
+      "method": "POST",
+      "path": "/campaigns/import",
+      "input": ["file"],
+      "success": "Upload confirmation"
+    },
+    "campaignExport": {
+      "method": "POST",
+      "path": "/campaigns/export",
+      "input": ["query campaign_name"],
+      "success": "Campaign ZIP"
+    },
+    "dziCreate": {
+      "method": "POST",
+      "path": "/dzis/create",
+      "input": ["campaign_name","new_dzi_name","row_val","col_val","dzi_meta_data","direction","videoN","mode-specific indexed fields"],
+      "success": "DziInfo with dzi_image"
+    },
+    "dziFromFolder": {
+      "method": "POST",
+      "path": "/dzis/createFromFolder",
+      "input": ["source_folder","campaign_name","new_dzi_name","row_val","col_val","dzi_meta_data","direction","frameSkippingNumber0"],
+      "success": "DziInfo with dzi_image"
+    },
+    "dziEdit": {
+      "method": "POST",
+      "path": "/dzis/edit",
+      "input": ["campaign_name","dzi_name","new_dzi_name","row_val","col_val"],
+      "success": "JSON success string"
+    },
+    "dziDelete": {
+      "method": "POST",
+      "path": "/dzis/delete",
+      "input": ["campaign_name","dzi_name"],
+      "success": "JSON success string"
+    },
+    "dziImport": {
+      "method": "POST",
+      "path": "/dzis/import",
+      "input": ["campaign_name","file"],
+      "success": "Upload confirmation"
+    },
+    "dziExport": {
+      "method": "POST",
+      "path": "/dzis/export",
+      "input": ["query campaign_name","query dzi_name"],
+      "success": "DZI ZIP"
+    },
+    "dziCsv": {
+      "method": "GET",
+      "path": "/dzis/exportCsv",
+      "input": ["query campaign_name","query dzi_name","query csv_name"],
+      "success": "CSV download"
+    },
+    "stream": {
+      "method": "GET",
+      "path": "/dzis/testStream",
+      "input": ["query type","optional key, derived"],
+      "success": "Media bytes or a DTG3 start response containing hlsUrl"
+    },
+    "hls": {
+      "method": "GET",
+      "path": "/dzis/testStream/hls/",
+      "input": ["query type, derived, rtaStreamKey or relative segment path"],
+      "success": "Playlist, segment or stop confirmation"
+    },
+    "tiles": {
+      "method": "GET",
+      "path": "/dzi_output/",
+      "input": ["campaign and DZI path"],
+      "success": "DZI descriptor or tile"
+    }
+  },
+  "data": {
+    "draft": {"input":" Pier /03","expected":"Pier03"},
+    "mosaic": {"new_dzi_name":"0_A","row_val":"0","col_val":"0","direction":"0","dzi_meta_data":"2","frameSkippingNumber0":"10","reverse0":"false","debug_mode":"false"},
+    "campaigns": {
+      "empty": null,
+      "sample": [{"name":"NorthPier","dzis":null},{"name":"SouthPier","dzis":null}]
+    },
+    "homeColumns": ["Select","S.No.","Name"],
+    "homeActions": {
+      "withoutSelection": ["home.add","home.import","home.debug"],
+      "withSelection": ["home.edit","home.delete","home.list","home.view","home.export"]
+    },
+    "staticCases": [
+      {"id":"empty","title":"Empty campaign table and available actions","fixture":"empty"},
+      {"id":"populated","title":"Campaign names and actions before selection","fixture":"sample"},
+      {"id":"selected","title":"Actions for a selected campaign","fixture":"sample","select":"NorthPier"}
+    ],
+    "streams": [
+      {"id":"default","source":"multi","counts":[1,2,4],"query":{"type":"s3"},"anchor":"useState(STREAM_TYPES.S3)"},
+      {"id":"test1","source":"multi","value":"test_stream1","counts":[1,2],"query":{"type":"s3","key":"ballast"},"anchor":"\"test_stream1\":\"ballast\""},
+      {"id":"test2","source":"multi","value":"test_stream2","counts":[2],"query":{"type":"s3","key":"outland"},"anchor":"\"test_stream2\":\"outland\""},
+      {"id":"test3","source":"multi","value":"test_stream3","counts":[1],"query":{"type":"s3","key":"cal1"},"anchor":"\"test_stream3\":\"cal1\""},
+      {"id":"test4","source":"multi","value":"test_stream4","counts":[2,4],"query":{"type":"s3","key":"cal2"},"anchor":"\"test_stream4\":\"cal2\""},
+      {"id":"rta1","source":"test_rta","value":"test_rta_stream1","counts":[2],"query":{"type":"s3","derived":"true","key":"1"},"anchor":"test_rta_stream1: ["},
+      {"id":"rta2","source":"test_rta","value":"test_rta_stream2","counts":[2],"query":{"type":"s3","derived":"true","key":"2"},"anchor":"test_rta_stream2: ["},
+      {"id":"rta3","source":"test_rta","value":"test_rta_stream3","counts":[2],"query":{"type":"s3","derived":"true","key":"3"},"anchor":"test_rta_stream3: ["},
+      {"id":"rta4","source":"test_rta","value":"test_rta_stream4","counts":[2],"query":{"type":"s3","derived":"true","key":"4"},"anchor":"test_rta_stream4: ["},
+      {"id":"camera","source":"camera","counts":[1],"anchor":"await navigator.mediaDevices.getUserMedia("}
+    ],
+    "recordingCases": [
+      {"stream":"camera","count":1},
+      {"stream":"test4","count":4}
+    ],
+    "hlsKeys": ["","1","2","3","4"]
+  },
+  "workflows": {
+    "draft": {
+      "title": "Enter and dismiss a campaign name",
+      "suite": "workflows",
+      "steps": ["home.add","home.name","home.cancel"]
+    },
+    "campaignLifecycle": {
+      "title": "Create, rename and delete a campaign",
+      "suite": "workflows",
+      "steps": ["home.add","home.create","home.select","home.edit","home.rename","home.select","home.delete"]
+    },
+    "playback": {
+      "title": "Start and stop a scanner source",
+      "suite": "workflows",
+      "steps": ["home.select","home.list","campaign.scanner","scanner.configure","scanner.start","scanner.stop"],
+      "variants": "streams"
+    },
+    "record": {
+      "title": "Record and stop an active scanner source",
+      "suite": "workflows",
+      "steps": ["home.select","home.list","campaign.scanner","scanner.configure","scanner.start","scanner.record","scanner.stopRecord","scanner.stop"],
+      "variants": "recordingCases"
+    },
+    "hls": {
+      "title": "Request a base or derived HLS playlist through the API",
+      "suite": "workflows",
+      "steps": ["scanner.start"],
+      "variants": "hlsKeys",
+      "endpoints": ["hls"]
+    },
+    "dtg3": {
+      "title": "Start and stop a DTG3 HLS producer through the API",
+      "suite": "media",
+      "steps": ["scanner.dtg3","scanner.stop"],
+      "endpoints": ["stream","hls"]
+    },
+    "mosaic": {
+      "title": "Create a frame-skipping mosaic through the API",
+      "suite": "media",
+      "steps": ["home.create","add.upload"],
+      "endpoints": ["campaignCreate","dziCreate"]
+    },
+    "addFromFolder": {
+      "title": "Create a DZI from a server-side video folder",
+      "suite": "catalog",
+      "steps": ["home.select","home.list","campaign.add","campaign.next","add.choose","add.folder"]
+    },
+    "inspectDzi": {
+      "title": "Inspect the metadata of a campaign DZI",
+      "suite": "catalog",
+      "steps": ["home.select","home.list","campaign.select","campaign.info"]
+    },
+    "annotationTransfer": {
+      "title": "Open a DZI and transfer annotation JSON",
+      "suite": "catalog",
+      "steps": ["home.select","home.list","campaign.select","campaign.view","viewer.tiles","viewer.draw","viewer.export","viewer.import"]
+    },
+    "campaignArchive": {
+      "title": "Export and import a campaign archive",
+      "suite": "catalog",
+      "steps": ["home.select","home.export","home.select","home.import"]
+    }
+  },
+  "gaps": [
+    {
+      "element": "scanner.type",
+      "option": "OutLand",
+      "anchor": "STREAM_TYPES.p",
+      "reason": "This visible option has no defined stream type or playback branch. Test Stream 2 separately maps to the outland API key."
+    },
+    {
+      "element": "scanner.type",
+      "option": "temp",
+      "anchor": "STREAM_TYPES.TEMP",
+      "reason": "This visible option has no defined stream type or playback branch."
+    }
+  ]
+}

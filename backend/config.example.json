@@ -1,0 +1,12 @@
+{
+  "port": 8081,
+  "data_path": "C:\\DZIViewerData",
+  "use_bundled_tools": true,
+  "save_videos": false,
+  "rtsp_url": "rtsp://camera-host:554/stream",
+  "extract_csv_sample": "C:\\DZIViewerData\\samples\\video1.mp4",
+  "stream_url": "https://example.com/default.mp4",
+  "stream_url_ballast": "https://example.com/ballast.mp4",
+  "stream_url_hls": "https://example.com/hls/stream.m3u8",
+  "stream_url_hls_rta": "https://example.com/rta/stream.m3u8"
+}

@@ -1,0 +1,71 @@
+{
+  "steps": [
+    { "name": "check-tools", "method": "GET", "path": "/check-tools", "informational": true },
+    { "name": "health", "method": "GET", "path": "/health" },
+
+    { "name": "campaign-create", "method": "POST", "path": "/campaigns/create",
+      "form": { "campaign_name": "zz_baseline" } },
+    { "name": "campaign-create-duplicate", "method": "POST", "path": "/campaigns/create",
+      "form": { "campaign_name": "zz_baseline" } },
+
+    { "name": "dzi-mode0-csv", "method": "POST", "path": "/dzis/create",
+      "form": { "campaign_name": "zz_baseline", "new_dzi_name": "m0", "row_val": "1", "col_val": "1",
+                "dzi_meta_data": "0", "direction": "0", "length0": "REPLACE", "reverse0": "false" },
+      "files": { "video0": "C:/baseline-samples/clip1.mp4", "csv0": "C:/baseline-samples/clip1.csv" },
+      "dzi": { "campaign": "zz_baseline", "name": "m0" } },
+
+    { "name": "dzi-mode1-structure", "method": "POST", "path": "/dzis/create",
+      "form": { "campaign_name": "zz_baseline", "new_dzi_name": "m1", "row_val": "1", "col_val": "2",
+                "dzi_meta_data": "1", "direction": "0", "fullStructureLength0": "REPLACE", "length0": "REPLACE", "reverse0": "false" },
+      "files": { "video0": "C:/baseline-samples/clip1.mp4" },
+      "dzi": { "campaign": "zz_baseline", "name": "m1" } },
+
+    { "name": "dzi-mode2-skipping", "method": "POST", "path": "/dzis/create",
+      "form": { "campaign_name": "zz_baseline", "new_dzi_name": "m2", "row_val": "1", "col_val": "3",
+                "dzi_meta_data": "2", "direction": "0", "frameSkippingNumber0": "REPLACE", "reverse0": "false" },
+      "files": { "video0": "C:/baseline-samples/clip1.mp4" },
+      "dzi": { "campaign": "zz_baseline", "name": "m2" } },
+
+    { "name": "dzi-mode3-offsets", "method": "POST", "path": "/dzis/create",
+      "form": { "campaign_name": "zz_baseline", "new_dzi_name": "m3", "row_val": "1", "col_val": "4",
+                "dzi_meta_data": "3", "direction": "0", "length0": "REPLACE", "offset0": "REPLACE", "reverse0": "false" },
+      "files": { "video0": "C:/baseline-samples/clip1.mp4", "csv0": "C:/baseline-samples/clip1.csv" },
+      "dzi": { "campaign": "zz_baseline", "name": "m3" } },
+
+    { "name": "dzi-mode4-ocr", "method": "POST", "path": "/dzis/create",
+      "form": { "campaign_name": "zz_baseline", "new_dzi_name": "m4", "row_val": "1", "col_val": "5",
+                "dzi_meta_data": "4", "direction": "0", "length0": "REPLACE", "reverse0": "false" },
+      "files": { "video0": "C:/baseline-samples/clip-with-overlay.mp4" },
+      "dzi": { "campaign": "zz_baseline", "name": "m4" } },
+
+    { "name": "dzi-multi-video-reversed", "method": "POST", "path": "/dzis/create",
+      "form": { "campaign_name": "zz_baseline", "new_dzi_name": "multi", "row_val": "2", "col_val": "1",
+                "dzi_meta_data": "0", "direction": "1", "length0": "REPLACE", "reverse0": "true" },
+      "files": { "video0": "C:/baseline-samples/clip1.mp4", "csv0": "C:/baseline-samples/clip1.csv",
+                 "video1": "C:/baseline-samples/clip2.mp4", "csv1": "C:/baseline-samples/clip2.csv" },
+      "dzi": { "campaign": "zz_baseline", "name": "multi" } },
+
+    { "name": "dzi-create-missing-fields", "method": "POST", "path": "/dzis/create",
+      "form": { "campaign_name": "zz_baseline" } },
+
+    { "name": "campaigns-list", "method": "GET", "path": "/campaigns/getAll" },
+
+    { "name": "dzi-edit", "method": "POST", "path": "/dzis/edit",
+      "form": { "campaign_name": "zz_baseline", "dzi_name": "m1", "new_dzi_name": "m1_renamed", "row_val": "9", "col_val": "9" },
+      "dzi": { "campaign": "zz_baseline", "name": "m1_renamed" } },
+    { "name": "dzi-export", "method": "POST", "path": "/dzis/export",
+      "query": { "campaign_name": "zz_baseline", "dzi_name": "m0" } },
+    { "name": "dzi-export-csv", "method": "GET", "path": "/dzis/exportCsv",
+      "query": { "campaign_name": "zz_baseline", "dzi_name": "m0", "csv_name": "REPLACE" } },
+    { "name": "campaign-export", "method": "POST", "path": "/campaigns/export",
+      "query": { "campaign_name": "zz_baseline" } },
+    { "name": "dzi-delete", "method": "POST", "path": "/dzis/delete",
+      "form": { "campaign_name": "zz_baseline", "dzi_name": "m2" } },
+
+    { "name": "campaign-edit", "method": "POST", "path": "/campaigns/edit",
+      "form": { "campaign_name": "zz_baseline", "new_campaign_name": "zz_baseline_2" } },
+    { "name": "campaigns-list-after-edits", "method": "GET", "path": "/campaigns/getAll" },
+    { "name": "campaign-delete", "method": "POST", "path": "/campaigns/delete",
+      "form": { "campaign_name": "zz_baseline_2" } }
+  ]
+}

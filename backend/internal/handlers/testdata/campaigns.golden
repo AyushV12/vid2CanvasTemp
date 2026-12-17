@@ -1,0 +1,90 @@
+=== list empty
+200 Content-Type="application/json"
+null
+
+=== create
+200 Content-Type="application/json"
+"Campaign successfully created"
+
+=== create duplicate
+400 Content-Type="text/plain; charset=utf-8"
+Campaign Name already exists
+
+=== create empty
+400 Content-Type="text/plain; charset=utf-8"
+Failed to parse names
+
+=== create reserved
+400 Content-Type="text/plain; charset=utf-8"
+Failed to parse names
+
+=== edit same
+400 Content-Type="text/plain; charset=utf-8"
+New Campaign Name should be different
+
+=== edit missing field
+400 Content-Type="text/plain; charset=utf-8"
+Failed to parse names
+
+=== edit reserved
+400 Content-Type="text/plain; charset=utf-8"
+Failed to parse names
+
+=== edit
+200 Content-Type="application/json"
+"Campaign successfully created"
+
+=== edit missing campaign
+500 Content-Type="text/plain; charset=utf-8"
+Failed to edit campaign directory name
+
+=== create c3
+200 Content-Type="application/json"
+"Campaign successfully created"
+
+=== edit onto existing
+400 Content-Type="text/plain; charset=utf-8"
+Campaign Name already exists
+
+=== list with dzi
+200 Content-Type="application/json"
+[{"name":"c2","dzis":[{"name":"d1","dzi_info":{"dzi_image":"","folder_name":"d1","dzi_meta_data":0,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":0,"height":0,"width":0,"row_val":2.5,"col_val":0,"csv_names":["a.csv"],"full_structure_lengths":null,"frame_lengths":null,"offset_values":null,"single_frame_info":null}}]},{"name":"c3","dzis":null}]
+
+=== export
+200 Content-Type="application/zip"
+zip[d1/:0:00000000 d1/d1.dzi:8:4d7b083f d1/d1.json:56:97c05a49 d1/d1_files/0/0_0.jpeg:4:768fa904 d1/d1_files/0/:0:00000000 d1/d1_files/:0:00000000]
+=== list skips zipper
+200 Content-Type="application/json"
+[{"name":"c2","dzis":[{"name":"d1","dzi_info":{"dzi_image":"","folder_name":"d1","dzi_meta_data":0,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":0,"height":0,"width":0,"row_val":2.5,"col_val":0,"csv_names":["a.csv"],"full_structure_lengths":null,"frame_lengths":null,"offset_values":null,"single_frame_info":null}}]},{"name":"c3","dzis":null}]
+
+=== import
+200
+Uploaded and extracted to <DATA>/imported successfully
+=== import duplicate
+400 Content-Type="text/plain; charset=utf-8"
+Campaign Name already exists
+
+=== import without file
+400 Content-Type="text/plain; charset=utf-8"
+Failed to get uploaded file: http: no such file
+
+=== list after import
+200 Content-Type="application/json"
+[{"name":"c2","dzis":[{"name":"d1","dzi_info":{"dzi_image":"","folder_name":"d1","dzi_meta_data":0,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":0,"height":0,"width":0,"row_val":2.5,"col_val":0,"csv_names":["a.csv"],"full_structure_lengths":null,"frame_lengths":null,"offset_values":null,"single_frame_info":null}}]},{"name":"c3","dzis":null},{"name":"imported","dzis":[{"name":"d1","dzi_info":{"dzi_image":"","folder_name":"d1","dzi_meta_data":0,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":0,"height":0,"width":0,"row_val":2.5,"col_val":0,"csv_names":["a.csv"],"full_structure_lengths":null,"frame_lengths":null,"offset_values":null,"single_frame_info":null}}]}]
+
+=== delete empty
+500 Content-Type="text/plain; charset=utf-8"
+Failed to parse names
+
+=== delete
+200 Content-Type="application/json"
+"Campaign successfully deleted"
+
+=== delete again
+200 Content-Type="application/json"
+"Campaign successfully deleted"
+
+=== list final
+200 Content-Type="application/json"
+[{"name":"c3","dzis":null},{"name":"imported","dzis":[{"name":"d1","dzi_info":{"dzi_image":"","folder_name":"d1","dzi_meta_data":0,"direction":0,"is_reverse":false,"pixel_by_unit_ratio":0,"height":0,"width":0,"row_val":2.5,"col_val":0,"csv_names":["a.csv"],"full_structure_lengths":null,"frame_lengths":null,"offset_values":null,"single_frame_info":null}}]}]
+
